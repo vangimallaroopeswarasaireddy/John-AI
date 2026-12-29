@@ -1,0 +1,23 @@
+{
+  "multi_doc_rag": {
+    "distinct_documents": 20,
+    "queries": 20,
+    "top1_hit_rate": 1.0,
+    "top3_hit_rate": 1.0,
+    "top5_hit_rate": 1.0,
+    "mrr": 1.0
+  },
+  "live_load_test": {
+    "total_requests": 100,
+    "concurrency": 10,
+    "errors": 0,
+    "error_rate": 0.0,
+    "throughput_rps": 97.06,
+    "duration_seconds": 1.03,
+    "latency_ms": {
+      "p50": 23.38,
+      "p95": 386.5,
+      "p99": 630.3
+    }
+  }
+}

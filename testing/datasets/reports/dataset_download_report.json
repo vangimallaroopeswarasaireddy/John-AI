@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-25T05:42:47.414508+00:00",
+  "results": [
+    {
+      "dataset": "bfcl",
+      "hf_id": "gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+      "status": "downloaded",
+      "rows": 25,
+      "size_bytes": 39966,
+      "sha256": "4bb4a118fde0658ee9dd7fce440292d9d7b36b1a79897328e2674f88e6b256f7",
+      "path": "testing\\datasets\\BFCL\\bfcl_sample_25.json",
+      "license": "Apache-2.0"
+    }
+  ]
+}

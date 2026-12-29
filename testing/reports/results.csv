@@ -1,0 +1,16 @@
+category,generated,executed,passed,failed,skipped,blocked,note
+ai_agents,12000,12000,12000,0,0,0,Executed in-process
+ai_brain,12000,12000,12000,0,0,0,Executed in-process
+ai_modes,6000,6000,6000,0,0,0,Executed in-process
+android,4000,0,0,0,0,4000,Requires Android emulator/device + Expo UI test runner
+api,5000,0,0,0,5000,0,Covered separately by 77/77 pytest FastAPI TestClient suites
+automation,5000,5000,5000,0,0,0,Executed in-process
+integrations,3000,0,0,0,0,3000,Requires authorized external API credentials/sandbox
+language,12000,12000,12000,0,0,0,Executed in-process
+memory,6000,6000,6000,0,0,0,Executed in-process
+performance,4000,4000,4000,0,0,0,Executed in-process
+regression,4000,0,0,0,4000,0,Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)
+research,8000,8000,8000,0,0,0,Executed in-process
+security,6000,6000,6000,0,0,0,Executed in-process
+vision,5000,0,0,0,0,5000,Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures
+voice,8000,0,0,0,0,8000,Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline

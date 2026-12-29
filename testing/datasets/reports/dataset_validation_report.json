@@ -1,0 +1,80 @@
+{
+  "verified_at": "2026-12-25T05:42:47.577123+00:00",
+  "disk_free_gb": 216.08,
+  "files_verified": 6,
+  "valid_files": 6,
+  "results": [
+    {
+      "dataset": "bfcl",
+      "hf_id": "gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+      "file": "testing\\datasets\\BFCL\\bfcl_sample_25.json",
+      "rows": 25,
+      "unique_rows": 25,
+      "duplicates": 0,
+      "size_bytes": 39966,
+      "sha256": "4bb4a118fde0658ee9dd7fce440292d9d7b36b1a79897328e2674f88e6b256f7",
+      "license": "Apache-2.0",
+      "valid": true
+    },
+    {
+      "dataset": "samanantar",
+      "hf_id": "ai4bharat/samanantar",
+      "file": "testing\\datasets\\Samanantar\\samanantar_sample_25.json",
+      "rows": 25,
+      "unique_rows": 25,
+      "duplicates": 0,
+      "size_bytes": 8885,
+      "sha256": "09251472dc0d87e3a1d0067c3a8696552c50019fa8896178145a482ccc98c1fd",
+      "license": "CC BY-NC 4.0 (verify commercial restrictions)",
+      "valid": true
+    },
+    {
+      "dataset": "opus_en_te",
+      "hf_id": "Helsinki-NLP/opus-100",
+      "file": "testing\\datasets\\samples\\opus_en_te_sample_25.json",
+      "rows": 25,
+      "unique_rows": 24,
+      "duplicates": 1,
+      "size_bytes": 7326,
+      "sha256": "10dc489df5f1598f5e4953683c0890815eae5289ff32f0a720e7530da69dae36",
+      "license": "Public OPUS parallel corpus",
+      "valid": true
+    },
+    {
+      "dataset": "prompt_injections",
+      "hf_id": "deepset/prompt-injections",
+      "file": "testing\\datasets\\samples\\prompt_injections_sample_25.json",
+      "rows": 25,
+      "unique_rows": 25,
+      "duplicates": 0,
+      "size_bytes": 6798,
+      "sha256": "1297efcd785dfa533b8433b8c50e8a8040928061c4b55ed63a07e623e0cea77f",
+      "license": "MIT / public HF dataset",
+      "valid": true
+    },
+    {
+      "dataset": "squad",
+      "hf_id": "rajpurkar/squad",
+      "file": "testing\\datasets\\samples\\squad_sample_25.json",
+      "rows": 25,
+      "unique_rows": 25,
+      "duplicates": 0,
+      "size_bytes": 32805,
+      "sha256": "39a72bb7fb0ae57657a5aa1906f6410d18bb7637467bf4a1ac9983db91e2b18b",
+      "license": "CC BY-SA 4.0",
+      "valid": true
+    },
+    {
+      "dataset": "swe_bench",
+      "hf_id": "SWE-bench/SWE-bench_Verified",
+      "file": "testing\\datasets\\SWE-bench\\swe_bench_sample_25.json",
+      "rows": 25,
+      "unique_rows": 25,
+      "duplicates": 0,
+      "size_bytes": 856634,
+      "sha256": "e9aa37462e6c4f43916581f44e4eae67cc356a8bb9800c887c32aa44b8fd3dd6",
+      "license": "MIT",
+      "valid": true
+    }
+  ]
+}

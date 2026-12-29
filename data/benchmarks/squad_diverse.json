@@ -1,0 +1,448 @@
+[
+  {
+    "row_idx": 0,
+    "row": {
+      "id": "56be4db0acb8001400a502ec",
+      "title": "Super_Bowl_50",
+      "context": "Super Bowl 50 was an American football game to determine the champion of the National Football League (NFL) for the 2015 season. The American Football Conference (AFC) champion Denver Broncos defeated the National Football Conference (NFC) champion Carolina Panthers 24–10 to earn their third Super Bowl title. The game was played on February 7, 2016, at Levi's Stadium in the San Francisco Bay Area at Santa Clara, California. As this was the 50th Super Bowl, the league emphasized the \"golden anniversary\" with various gold-themed initiatives, as well as temporarily suspending the tradition of naming each Super Bowl game with Roman numerals (under which the game would have been known as \"Super Bowl L\"), so that the logo could prominently feature the Arabic numerals 50.",
+      "question": "Which NFL team represented the AFC at Super Bowl 50?",
+      "answers": {
+        "text": [
+          "Denver Broncos",
+          "Denver Broncos",
+          "Denver Broncos"
+        ],
+        "answer_start": [
+          177,
+          177,
+          177
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 300,
+    "row": {
+      "id": "56d99da8dc89441400fdb5fd",
+      "title": "Super_Bowl_50",
+      "context": "The Broncos' defense ranked first in the NFL yards allowed (4,530) for the first time in franchise history, and fourth in points allowed (296). Defensive ends Derek Wolfe and Malik Jackson each had 5½ sacks. Pro Bowl linebacker Von Miller led the team with 11 sacks, forced four fumbles, and recovered three. Linebacker DeMarcus Ware was selected to play in the Pro Bowl for the ninth time in his career, ranking second on the team with 7½ sacks. Linebacker Brandon Marshall led the team in total tackles with 109, while Danny Trevathan ranked second with 102. Cornerbacks Aqib Talib (three interceptions) and Chris Harris, Jr. (two interceptions) were the other two Pro Bowl selections from the defense.",
+      "question": "Who forced four fumbles for the Broncos in the 2015 season?",
+      "answers": {
+        "text": [
+          "Von Miller",
+          "Von Miller",
+          "Miller"
+        ],
+        "answer_start": [
+          228,
+          228,
+          232
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 600,
+    "row": {
+      "id": "56bec38b3aeaaa14008c939a",
+      "title": "Super_Bowl_50",
+      "context": "QuickBooks sponsored a \"Small Business Big Game\" contest, in which Death Wish Coffee had a 30-second commercial aired free of charge courtesy of QuickBooks. Death Wish Coffee beat out nine other contenders from across the United States for the free advertisement.",
+      "question": "Besides Death Wish Coffee, how many other competitors participated in the contest?",
+      "answers": {
+        "text": [
+          "nine",
+          "nine",
+          "nine"
+        ],
+        "answer_start": [
+          184,
+          184,
+          184
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 900,
+    "row": {
+      "id": "573312fcd058e614000b56e7",
+      "title": "Warsaw",
+      "context": "In 2012 the Economist Intelligence Unit ranked Warsaw as the 32nd most liveable city in the world. It was also ranked as one of the most liveable cities in Central Europe. Today Warsaw is considered an \"Alpha–\" global city, a major international tourist destination and a significant cultural, political and economic hub. Warsaw's economy, by a wide variety of industries, is characterised by FMCG manufacturing, metal processing, steel and electronic manufacturing and food processing. The city is a significant centre of research and development, BPO, ITO, as well as of the Polish media industry. The Warsaw Stock Exchange is one of the largest and most important in Central and Eastern Europe. Frontex, the European Union agency for external border security, has its headquarters in Warsaw. It has been said that Warsaw, together with Frankfurt, London, Paris and Barcelona is one of the cities with the highest number of skyscrapers in the European Union. Warsaw has also been called \"Eastern Europe’s chic cultural capital with thriving art and club scenes and serious restaurants\".",
+      "question": "When was Warsaw ranked as the 32nd most liveable city in the world?",
+      "answers": {
+        "text": [
+          "2012",
+          "2012",
+          "2012"
+        ],
+        "answer_start": [
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 1200,
+    "row": {
+      "id": "56e0bb9f7aa994140058e6ce",
+      "title": "Nikola_Tesla",
+      "context": "Tesla was renowned for his achievements and showmanship, eventually earning him a reputation in popular culture as an archetypal \"mad scientist\". His patents earned him a considerable amount of money, much of which was used to finance his own projects with varying degrees of success.:121,154 He lived most of his life in a series of New York hotels, through his retirement. Tesla died on 7 January 1943. His work fell into relative obscurity after his death, but in 1960 the General Conference on Weights and Measures named the SI unit of magnetic flux density the tesla in his honor. There has been a resurgence in popular interest in Tesla since the 1990s.",
+      "question": "When did people once again start to show an interest in Tesla?",
+      "answers": {
+        "text": [
+          "1990s",
+          "the 1990s",
+          "1990s"
+        ],
+        "answer_start": [
+          653,
+          649,
+          653
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 1500,
+    "row": {
+      "id": "56e10296cd28a01900c67423",
+      "title": "Nikola_Tesla",
+      "context": "In December 1901, Marconi successfully transmitted the letter S from England to Newfoundland, terminating Tesla's relationship with Morgan.[improper synthesis?] Over the next five years, Tesla wrote over 50 letters to Morgan, pleading for and demanding additional funding to complete the construction of Wardenclyffe. Tesla continued the project for another nine months. The tower was erected to its full 187 feet (57 m). In July 1903, Tesla wrote to Morgan that in addition to wireless communication, Wardenclyffe would be capable of wireless transmission of electric power. On 14 October 1904, Morgan finally replied through his secretary, stating, \"It will be impossible for [me] to do anything in the matter,\" after Tesla had written to Morgan when the financier was meeting with the Archbishop of Canterbury in an attempt to appeal to his Christian spirit.",
+      "question": "How much correspondence did Tesla send Morgan in the five years following 1901?",
+      "answers": {
+        "text": [
+          "over 50 letters",
+          "over 50 letters",
+          "50 letters"
+        ],
+        "answer_start": [
+          199,
+          199,
+          204
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 1800,
+    "row": {
+      "id": "56e1c9bfe3433e1400423193",
+      "title": "Computational_complexity_theory",
+      "context": "Many complexity classes are defined using the concept of a reduction. A reduction is a transformation of one problem into another problem. It captures the informal notion of a problem being at least as difficult as another problem. For instance, if a problem X can be solved using an algorithm for Y, X is no more difficult than Y, and we say that X reduces to Y. There are many different types of reductions, based on the method of reduction, such as Cook reductions, Karp reductions and Levin reductions, and the bound on the complexity of reductions, such as polynomial-time reductions or log-space reductions.",
+      "question": "Reduction essentially takes one problem and converts into what?",
+      "answers": {
+        "text": [
+          "another problem",
+          "another problem",
+          "another problem"
+        ],
+        "answer_start": [
+          122,
+          122,
+          122
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 2100,
+    "row": {
+      "id": "56e7770037bdd419002c3fe2",
+      "title": "Teacher",
+      "context": "For the salary year beginning April 2008, unpromoted teachers in Scotland earned from £20,427 for a Probationer, up to £32,583 after 6 years teaching, but could then go on to earn up to £39,942 as they complete the modules to earn Chartered Teacher Status (requiring at least 6 years at up to two modules per year.) Promotion to Principal Teacher positions attracts a salary of between £34,566 and £44,616; Deputy Head, and Head teachers earn from £40,290 to £78,642. Teachers in Scotland can be registered members of trade unions with the main ones being the Educational Institute of Scotland and the Scottish Secondary Teachers' Association.",
+      "question": "What would a Probationer need to do to earn more money, after 6 years?",
+      "answers": {
+        "text": [
+          "earn Chartered Teacher Status",
+          "complete the modules to earn Chartered Teacher Status",
+          "complete the modules to earn Chartered Teacher Status"
+        ],
+        "answer_start": [
+          226,
+          202,
+          202
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 2400,
+    "row": {
+      "id": "56f86966aef2371900626053",
+      "title": "Martin_Luther",
+      "context": "Luther's Small Catechism proved especially effective in helping parents teach their children; likewise the Larger Catechism was effective for pastors. Using the German vernacular, they expressed the Apostles' Creed in simpler, more personal, Trinitarian language. He rewrote each article of the Creed to express the character of the Father, the Son, or the Holy Spirit. Luther's goal was to enable the catechumens to see themselves as a personal object of the work of the three persons of the Trinity, each of which works in the catechumen's life. That is, Luther depicted the Trinity not as a doctrine to be learned, but as persons to be known. The Father creates, the Son redeems, and the Spirit sanctifies, a divine unity with separate personalities. Salvation originates with the Father and draws the believer to the Father. Luther's treatment of the Apostles' Creed must be understood in the context of the Decalogue (the Ten Commandments) and the Lord's Prayer, which are also part of the Lutheran catechical teaching.",
+      "question": "Which work of Luther's is effective in teaching children?",
+      "answers": {
+        "text": [
+          "Small Catechism",
+          "Small Catechism",
+          "Small Catechism"
+        ],
+        "answer_start": [
+          9,
+          9,
+          9
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 2700,
+    "row": {
+      "id": "5705fb7f52bb891400689753",
+      "title": "Southern_California",
+      "context": "Traveling south on Interstate 5, the main gap to continued urbanization is Camp Pendleton. The cities and communities along Interstate 15 and Interstate 215 are so inter-related that Temecula and Murrieta have as much connection with the San Diego metropolitan area as they do with the Inland Empire. To the east, the United States Census Bureau considers the San Bernardino and Riverside County areas, Riverside-San Bernardino area as a separate metropolitan area from Los Angeles County. While many commute to L.A. and Orange Counties, there are some differences in development, as most of San Bernardino and Riverside Counties (the non-desert portions) were developed in the 1980s and 1990s. Newly developed exurbs formed in the Antelope Valley north of Los Angeles, the Victor Valley and the Coachella Valley with the Imperial Valley. Also, population growth was high in the Bakersfield-Kern County, Santa Maria and San Luis Obispo areas.",
+      "question": "Other than L.A. which other county do many people commute to?",
+      "answers": {
+        "text": [
+          "Orange",
+          "Orange Counties",
+          "Orange"
+        ],
+        "answer_start": [
+          521,
+          521,
+          521
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 3000,
+    "row": {
+      "id": "570d44abb3d812140066d600",
+      "title": "Victoria_(Australia)",
+      "context": "As of August 2010, Victoria had 1,548 public schools, 489 Catholic schools and 214 independent schools. Just under 540,800 students were enrolled in public schools, and just over 311,800 in private schools. Over 61 per cent of private students attend Catholic schools. More than 462,000 students were enrolled in primary schools and more than 390,000 in secondary schools. Retention rates for the final two years of secondary school were 77 per cent for public school students and 90 per cent for private school students. Victoria has about 63,519 full-time teachers.",
+      "question": "How many full time teachers does Victoria have?",
+      "answers": {
+        "text": [
+          "63,519",
+          "63,519",
+          "63,519"
+        ],
+        "answer_start": [
+          541,
+          541,
+          541
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 3300,
+    "row": {
+      "id": "57113f83b654c5140001fc2c",
+      "title": "Steam_engine",
+      "context": "Near the end of the 19th century compound engines came into widespread use. Compound engines exhausted steam in to successively larger cylinders to accommodate the higher volumes at reduced pressures, giving improved efficiency. These stages were called expansions, with double and triple expansion engines being common, especially in shipping where efficiency was important to reduce the weight of coal carried. Steam engines remained the dominant source of power until the early 20th century, when advances in the design of electric motors and internal combustion engines gradually resulted in the replacement of reciprocating (piston) steam engines, with shipping in the 20th-century relying upon the steam turbine.",
+      "question": "What product was notably shipped in vessels equipped with double and triple expansion engines?",
+      "answers": {
+        "text": [
+          "coal",
+          "coal"
+        ],
+        "answer_start": [
+          399,
+          399
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 3600,
+    "row": {
+      "id": "571caac55efbb31900334dc9",
+      "title": "Oxygen",
+      "context": "By the late 19th century scientists realized that air could be liquefied, and its components isolated, by compressing and cooling it. Using a cascade method, Swiss chemist and physicist Raoul Pierre Pictet evaporated liquid sulfur dioxide in order to liquefy carbon dioxide, which in turn was evaporated to cool oxygen gas enough to liquefy it. He sent a telegram on December 22, 1877 to the French Academy of Sciences in Paris announcing his discovery of liquid oxygen. Just two days later, French physicist Louis Paul Cailletet announced his own method of liquefying molecular oxygen. Only a few drops of the liquid were produced in either case so no meaningful analysis could be conducted. Oxygen was liquified in stable state for the first time on March 29, 1883 by Polish scientists from Jagiellonian University, Zygmunt Wróblewski and Karol Olszewski.",
+      "question": "What minor amount of liquid oxygen was produced by early French experimenters?",
+      "answers": {
+        "text": [
+          "few drops",
+          "a few drops",
+          "a few drops",
+          "a few drops",
+          "Only a few drops"
+        ],
+        "answer_start": [
+          594,
+          592,
+          592,
+          592,
+          587
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 3900,
+    "row": {
+      "id": "5725c948ec44d21400f3d578",
+      "title": "Apollo_program",
+      "context": "The LOR method had the advantage of allowing the lander spacecraft to be used as a \"lifeboat\" in the event of a failure of the command ship. Some documents prove this theory was discussed before and after the method was chosen. A 1964 MSC study concluded, \"The LM [as lifeboat] ... was finally dropped, because no single reasonable CSM failure could be identified that would prohibit use of the SPS.\" Ironically, just such a failure happened on Apollo 13 when an oxygen tank explosion left the command ship without electrical power. The Lunar Module provided propulsion, electrical power and life support to get the crew home safely.",
+      "question": "What Apollo mission was this LOR method used and needed?",
+      "answers": {
+        "text": [
+          "Apollo 13",
+          "13",
+          "Apollo 13",
+          "Apollo 13",
+          "Apollo 13"
+        ],
+        "answer_start": [
+          445,
+          452,
+          445,
+          445,
+          445
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 4200,
+    "row": {
+      "id": "57269cc3dd62a815002e8b13",
+      "title": "European_Union_law",
+      "context": "While the Treaties and Regulations will have direct effect (if clear, unconditional and immediate), Directives do not generally give citizens (as opposed to the member state) standing to sue other citizens. In theory, this is because TFEU article 288 says Directives are addressed to the member states and usually \"leave to the national authorities the choice of form and methods\" to implement. In part this reflects that directives often create minimum standards, leaving member states to apply higher standards. For example, the Working Time Directive requires that every worker has at least 4 weeks paid holidays each year, but most member states require more than 28 days in national law. However, on the current position adopted by the Court of Justice, citizens have standing to make claims based on national laws that implement Directives, but not from Directives themselves. Directives do not have so called \"horizontal\" direct effect (i.e. between non-state parties). This view was instantly controversial, and in the early 1990s three Advocate Generals persuasively argued that Directives should create rights and duties for all citizens. The Court of Justice refused, but there are five large exceptions.",
+      "question": "How many paid holiday days does the Working Time directive require workers to have each year?",
+      "answers": {
+        "text": [
+          "4 weeks",
+          "4 weeks paid holidays each year",
+          "4 weeks paid"
+        ],
+        "answer_start": [
+          594,
+          594,
+          594
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 4500,
+    "row": {
+      "id": "57263eaa38643c19005ad374",
+      "title": "Ctenophora",
+      "context": "Ctenophora (/tᵻˈnɒfərə/; singular ctenophore, /ˈtɛnəfɔːr/ or /ˈtiːnəfɔːr/; from the Greek κτείς kteis 'comb' and φέρω pherō 'carry'; commonly known as comb jellies) is a phylum of animals that live in marine waters worldwide. Their most distinctive feature is the ‘combs’ – groups of cilia which they use for swimming – they are the largest animals that swim by means of cilia. Adults of various species range from a few millimeters to 1.5 m (4 ft 11 in) in size. Like cnidarians, their bodies consist of a mass of jelly, with one layer of cells on the outside and another lining the internal cavity. In ctenophores, these layers are two cells deep, while those in cnidarians are only one cell deep. Some authors combined ctenophores and cnidarians in one phylum, Coelenterata, as both groups rely on water flow through the body cavity for both digestion and respiration. Increasing awareness of the differences persuaded more recent authors to classify them as separate phyla.",
+      "question": "What does ctenophora mean in Greek?",
+      "answers": {
+        "text": [
+          "κτείς kteis 'comb' and φέρω pherō 'carry'",
+          "κτείς kteis 'comb' and φέρω pherō 'carry'",
+          "kteis 'comb' and φέρω pherō 'carry'"
+        ],
+        "answer_start": [
+          90,
+          90,
+          96
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 4800,
+    "row": {
+      "id": "5725fe63ec44d21400f3d7df",
+      "title": "Fresno,_California",
+      "context": "Fresno is the largest U.S. city not directly linked to an Interstate highway. When the Interstate Highway System was created in the 1950s, the decision was made to build what is now Interstate 5 on the west side of the Central Valley, and thus bypass many of the population centers in the region, instead of upgrading what is now State Route 99. Due to rapidly raising population and traffic in cities along SR 99, as well as the desirability of Federal funding, much discussion has been made to upgrade it to interstate standards and eventually incorporate it into the interstate system, most likely as Interstate 9. Major improvements to signage, lane width, median separation, vertical clearance, and other concerns are currently underway.",
+      "question": "Which State Route has been in discussion to upgrade to interstate standards?",
+      "answers": {
+        "text": [
+          "99",
+          "State Route 99",
+          "State Route 99"
+        ],
+        "answer_start": [
+          411,
+          330,
+          330
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 5100,
+    "row": {
+      "id": "57267d52708984140094c7d9",
+      "title": "Geology",
+      "context": "Structural geologists use microscopic analysis of oriented thin sections of geologic samples to observe the fabric within the rocks which gives information about strain within the crystalline structure of the rocks. They also plot and combine measurements of geological structures in order to better understand the orientations of faults and folds in order to reconstruct the history of rock deformation in the area. In addition, they perform analog and numerical experiments of rock deformation in large and small settings.",
+      "question": "What type of geologists give information about strain within the crystalline structure of the rocks?",
+      "answers": {
+        "text": [
+          "Structural geologists",
+          "Structural",
+          "Structural"
+        ],
+        "answer_start": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 5400,
+    "row": {
+      "id": "57269fab5951b619008f780b",
+      "title": "Newcastle_upon_Tyne",
+      "context": "Musicians Eric Burdon, Sting, Mark Knopfler, Alan Hull, Cheryl Cole and Neil Tennant lived in Newcastle. Hank Marvin and Bruce Welch were both former pupils of Rutherford Grammar School, actors Charlie Hunnam and James Scott, entertainers Ant and Dec and international footballers Michael Carrick and Alan Shearer were born in Newcastle. Multiple circumnavigator David Scott Cowper, Nobel Prize winning physicist Peter Higgs, and former WWE NXT champion Neville were born in the city. John Dunn, inventor of keyed Northumbrian smallpipes, the most characteristic musical instrument in the region, lived and worked in the city.",
+      "question": "What city was former WWE NXT champion Neville born in?",
+      "answers": {
+        "text": [
+          "Newcastle",
+          "Newcastle",
+          "Newcastle."
+        ],
+        "answer_start": [
+          94,
+          327,
+          327
+        ]
+      }
+    },
+    "truncated_cells": []
+  },
+  {
+    "row_idx": 5700,
+    "row": {
+      "id": "57267b755951b619008f7437",
+      "title": "American_Broadcasting_Company",
+      "context": "The American Broadcasting Company (ABC) (stylized in its logo as abc since 1957) is an American commercial broadcast television network that is owned by the Disney–ABC Television Group, a subsidiary of Disney Media Networks division of The Walt Disney Company. The network is part of the Big Three television networks. The network is headquartered on Columbus Avenue and West 66th Street in Manhattan, with additional major offices and production facilities in New York City, Los Angeles and Burbank, California.",
+      "question": "Disney-ABC Television Group is a subsidiary of what division of the Walt Disney Company?",
+      "answers": {
+        "text": [
+          "Disney Media Networks",
+          "Disney Media Networks",
+          "Disney Media Networks"
+        ],
+        "answer_start": [
+          202,
+          202,
+          202
+        ]
+      }
+    },
+    "truncated_cells": []
+  }
+]

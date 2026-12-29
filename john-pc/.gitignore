@@ -1,0 +1,34 @@
+# Virtual environment
+.venv/
+venv/
+
+# Secrets and local environment overrides
+.env
+.env.*
+!.env.example
+
+# Runtime SQLite databases & WAL files
+*.db
+*.db-wal
+*.db-shm
+
+# Logs, screenshots, and local status reports
+update.log
+update_status.json
+screenshot_*.png
+
+# Downloaded local voice / ML model weights
+models/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Optional HUD frontend build
+dashboard/node_modules/
+dashboard/dist/
+
+# OS metadata
+Thumbs.db
+desktop.ini

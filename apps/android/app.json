@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "JOHN AI",
+    "slug": "john-ai",
+    "scheme": "johnai",
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "plugins": ["expo-secure-store"],
+    "android": {
+      "package": "com.johnai.mobile",
+      "permissions": ["RECORD_AUDIO", "CAMERA", "INTERNET"]
+    }
+  }
+}

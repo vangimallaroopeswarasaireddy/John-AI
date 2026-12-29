@@ -1,0 +1,57 @@
+{
+  "samanantar_25": {
+    "en_detected": "25/25",
+    "te_detected": "25/25",
+    "gemini_3sample_avg_chrf": 0.5149,
+    "chrf_scores": [
+      0.4817,
+      0.6241,
+      0.4389
+    ]
+  },
+  "swe_bench_25": {
+    "rows": 25,
+    "distinct_repos": 2,
+    "repos": [
+      "astropy/astropy",
+      "django/django"
+    ],
+    "patches_present": 25,
+    "docker_eval": "not_executed_requires_docker"
+  },
+  "bfcl_5_live_gemini": {
+    "exact_fn_selection": "5/5",
+    "details": [
+      {
+        "id": "exec_simple_0",
+        "expected": "calc_binomial_probability",
+        "predicted": "calc_binomial_probability",
+        "match": true
+      },
+      {
+        "id": "exec_simple_1",
+        "expected": "calc_binomial_probability",
+        "predicted": "calc_binomial_probability",
+        "match": true
+      },
+      {
+        "id": "exec_simple_2",
+        "expected": "calculate_cosine_similarity",
+        "predicted": "calculate_cosine_similarity",
+        "match": true
+      },
+      {
+        "id": "exec_simple_3",
+        "expected": "calculate_cosine_similarity",
+        "predicted": "calculate_cosine_similarity",
+        "match": true
+      },
+      {
+        "id": "exec_simple_4",
+        "expected": "calculate_density",
+        "predicted": "calculate_density",
+        "match": true
+      }
+    ]
+  }
+}

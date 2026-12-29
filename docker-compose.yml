@@ -1,0 +1,22 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: john-ai-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: john_ai
+      MYSQL_USER: john_user
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-change_me_local_only}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-change_me_root_only}
+    ports:
+      - "127.0.0.1:3306:3306"
+    volumes:
+      - john_mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  john_mysql_data:

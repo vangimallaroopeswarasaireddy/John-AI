@@ -1,0 +1,8 @@
+[project]
+name = "john-desktop-ai"
+version = "0.1.0"
+description = "Local-first Windows computer-use AI desktop assistant powered by FastAPI and Ollama."
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

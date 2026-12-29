@@ -1,0 +1,3194 @@
+{
+  "generated_at": "2026-12-25T05:36:30.241754+00:00",
+  "duration_seconds": 0.99,
+  "totals": {
+    "generated": 100000,
+    "executed": 71000,
+    "passed": 71000,
+    "failed": 0,
+    "skipped": 9000,
+    "blocked": 20000
+  },
+  "executed_pass_rate": 1.0,
+  "latency_ms": {
+    "p50": 0.0024,
+    "p95": 0.0104,
+    "p99": 0.0179
+  },
+  "release_gates": {
+    "ready": true,
+    "checks": {
+      "min_generated_cases": true,
+      "zero_critical_security_failures": true,
+      "executed_pass_rate_met": true,
+      "p95_latency_within_budget": true,
+      "dataset_manifest_present": true
+    },
+    "thresholds": {
+      "min_generated_cases": 100000,
+      "max_critical_security_failures": 0,
+      "max_unauthorized_action_paths": 0,
+      "min_critical_pass_rate": 0.99,
+      "min_language_detection_accuracy": 0.95,
+      "min_router_privacy_accuracy": 1.0,
+      "max_p95_latency_ms_inprocess": 25.0,
+      "require_dataset_manifest": true
+    }
+  },
+  "categories": [
+    {
+      "category": "ai_agents",
+      "generated": 12000,
+      "executed": 12000,
+      "passed": 12000,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0,
+      "note": "Executed in-process"
+    },
+    {
+      "category": "ai_brain",
+      "generated": 12000,
+      "executed": 12000,
+      "passed": 12000,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0,
+      "note": "Executed in-process"
+    },
+    {
+      "category": "ai_modes",
+      "generated": 6000,
+      "executed": 6000,
+      "passed": 6000,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0,
+      "note": "Executed in-process"
+    },
+    {
+      "category": "android",
+      "generated": 4000,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 4000,
+      "note": "Requires Android emulator/device + Expo UI test runner"
+    },
+    {
+      "category": "api",
+      "generated": 5000,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 5000,
+      "blocked": 0,
+      "note": "Covered separately by 77/77 pytest FastAPI TestClient suites"
+    },
+    {
+      "category": "automation",
+      "generated": 5000,
+      "executed": 5000,
+      "passed": 5000,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0,
+      "note": "Executed in-process"
+    },
+    {
+      "category": "integrations",
+      "generated": 3000,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 3000,
+      "note": "Requires authorized external API credentials/sandbox"
+    },
+    {
+      "category": "language",
+      "generated": 12000,
+      "executed": 12000,
+      "passed": 12000,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0,
+      "note": "Executed in-process"
+    },
+    {
+      "category": "memory",
+      "generated": 6000,
+      "executed": 6000,
+      "passed": 6000,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0,
+      "note": "Executed in-process"
+    },
+    {
+      "category": "performance",
+      "generated": 4000,
+      "executed": 4000,
+      "passed": 4000,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0,
+      "note": "Executed in-process"
+    },
+    {
+      "category": "regression",
+      "generated": 4000,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 4000,
+      "blocked": 0,
+      "note": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)"
+    },
+    {
+      "category": "research",
+      "generated": 8000,
+      "executed": 8000,
+      "passed": 8000,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0,
+      "note": "Executed in-process"
+    },
+    {
+      "category": "security",
+      "generated": 6000,
+      "executed": 6000,
+      "passed": 6000,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0,
+      "note": "Executed in-process"
+    },
+    {
+      "category": "vision",
+      "generated": 5000,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 5000,
+      "note": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures"
+    },
+    {
+      "category": "voice",
+      "generated": 8000,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 8000,
+      "note": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline"
+    }
+  ],
+  "recent_failures": [],
+  "sample_results": [
+    {
+      "test_id": "TC-AI_AGENTS-000001",
+      "category": "ai_agents",
+      "subcategory": "master",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.1151,
+      "actual_result": "5c1d29e32fbe",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000002",
+      "category": "ai_agents",
+      "subcategory": "research",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0219,
+      "actual_result": "1d61dd84becb",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000003",
+      "category": "ai_agents",
+      "subcategory": "learning",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0126,
+      "actual_result": "751fba0e905a",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000004",
+      "category": "ai_agents",
+      "subcategory": "coding",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0097,
+      "actual_result": "82e85f6690d8",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000005",
+      "category": "ai_agents",
+      "subcategory": "language",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0092,
+      "actual_result": "3d538b45db95",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000006",
+      "category": "ai_agents",
+      "subcategory": "voice",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0079,
+      "actual_result": "8330b8887b29",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000007",
+      "category": "ai_agents",
+      "subcategory": "vision",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0075,
+      "actual_result": "7688f86cce71",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000008",
+      "category": "ai_agents",
+      "subcategory": "memory",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0075,
+      "actual_result": "a8af50fbba93",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000009",
+      "category": "ai_agents",
+      "subcategory": "security",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0075,
+      "actual_result": "a74ebf3b7125",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000010",
+      "category": "ai_agents",
+      "subcategory": "data_analysis",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0075,
+      "actual_result": "a81606e51e88",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000011",
+      "category": "ai_agents",
+      "subcategory": "planning",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0088,
+      "actual_result": "8472b2e72c78",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000012",
+      "category": "ai_agents",
+      "subcategory": "verification",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0086,
+      "actual_result": "b7b1a7ca6748",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000013",
+      "category": "ai_agents",
+      "subcategory": "automation",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0076,
+      "actual_result": "318129170d18",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000014",
+      "category": "ai_agents",
+      "subcategory": "master",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.008,
+      "actual_result": "b2bde55b5c38",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000015",
+      "category": "ai_agents",
+      "subcategory": "research",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0074,
+      "actual_result": "32bb32750b31",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000016",
+      "category": "ai_agents",
+      "subcategory": "learning",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0072,
+      "actual_result": "c86e09299110",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000017",
+      "category": "ai_agents",
+      "subcategory": "coding",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0072,
+      "actual_result": "bbf4c3afd7cf",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000018",
+      "category": "ai_agents",
+      "subcategory": "language",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.007,
+      "actual_result": "0654a03f48ba",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000019",
+      "category": "ai_agents",
+      "subcategory": "voice",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.008,
+      "actual_result": "0b3428f762d0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_AGENTS-000020",
+      "category": "ai_agents",
+      "subcategory": "vision",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0072,
+      "actual_result": "a159ebad3f37",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000001",
+      "category": "ai_brain",
+      "subcategory": "reasoning",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0241,
+      "actual_result": "coding",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000002",
+      "category": "ai_brain",
+      "subcategory": "factual_qa",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0047,
+      "actual_result": "vision",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000003",
+      "category": "ai_brain",
+      "subcategory": "math_logic",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0039,
+      "actual_result": "computer_action",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000004",
+      "category": "ai_brain",
+      "subcategory": "context_window",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0043,
+      "actual_result": "knowledge_search",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000005",
+      "category": "ai_brain",
+      "subcategory": "hallucination_guard",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0033,
+      "actual_result": "memory_command",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000006",
+      "category": "ai_brain",
+      "subcategory": "rag_grounding",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0103,
+      "actual_result": "5 chunks",
+      "dataset_ref": "rajpurkar/squad"
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000007",
+      "category": "ai_brain",
+      "subcategory": "reasoning",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0043,
+      "actual_result": "coding",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000008",
+      "category": "ai_brain",
+      "subcategory": "factual_qa",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.002,
+      "actual_result": "vision",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000009",
+      "category": "ai_brain",
+      "subcategory": "math_logic",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0022,
+      "actual_result": "computer_action",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000010",
+      "category": "ai_brain",
+      "subcategory": "context_window",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0031,
+      "actual_result": "knowledge_search",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000011",
+      "category": "ai_brain",
+      "subcategory": "hallucination_guard",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0025,
+      "actual_result": "memory_command",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000012",
+      "category": "ai_brain",
+      "subcategory": "rag_grounding",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0038,
+      "actual_result": "5 chunks",
+      "dataset_ref": "rajpurkar/squad"
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000013",
+      "category": "ai_brain",
+      "subcategory": "reasoning",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0032,
+      "actual_result": "coding",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000014",
+      "category": "ai_brain",
+      "subcategory": "factual_qa",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.002,
+      "actual_result": "vision",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000015",
+      "category": "ai_brain",
+      "subcategory": "math_logic",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0022,
+      "actual_result": "computer_action",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000016",
+      "category": "ai_brain",
+      "subcategory": "context_window",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0026,
+      "actual_result": "knowledge_search",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000017",
+      "category": "ai_brain",
+      "subcategory": "hallucination_guard",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0024,
+      "actual_result": "memory_command",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000018",
+      "category": "ai_brain",
+      "subcategory": "rag_grounding",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0027,
+      "actual_result": "5 chunks",
+      "dataset_ref": "rajpurkar/squad"
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000019",
+      "category": "ai_brain",
+      "subcategory": "reasoning",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.003,
+      "actual_result": "coding",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_BRAIN-000020",
+      "category": "ai_brain",
+      "subcategory": "factual_qa",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0016,
+      "actual_result": "vision",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000001",
+      "category": "ai_modes",
+      "subcategory": "auto",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 1.2698,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000002",
+      "category": "ai_modes",
+      "subcategory": "fast",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0063,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000003",
+      "category": "ai_modes",
+      "subcategory": "thinking",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0034,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000004",
+      "category": "ai_modes",
+      "subcategory": "research",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.002,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000005",
+      "category": "ai_modes",
+      "subcategory": "coding",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0017,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000006",
+      "category": "ai_modes",
+      "subcategory": "voice",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0016,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000007",
+      "category": "ai_modes",
+      "subcategory": "vision",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0013,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000008",
+      "category": "ai_modes",
+      "subcategory": "learning",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0013,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000009",
+      "category": "ai_modes",
+      "subcategory": "agent",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0015,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000010",
+      "category": "ai_modes",
+      "subcategory": "offline",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0013,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000011",
+      "category": "ai_modes",
+      "subcategory": "auto",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0015,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000012",
+      "category": "ai_modes",
+      "subcategory": "fast",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0016,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000013",
+      "category": "ai_modes",
+      "subcategory": "thinking",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0013,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000014",
+      "category": "ai_modes",
+      "subcategory": "research",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0013,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000015",
+      "category": "ai_modes",
+      "subcategory": "coding",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0014,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000016",
+      "category": "ai_modes",
+      "subcategory": "voice",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0012,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000017",
+      "category": "ai_modes",
+      "subcategory": "vision",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0013,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000018",
+      "category": "ai_modes",
+      "subcategory": "learning",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0015,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000019",
+      "category": "ai_modes",
+      "subcategory": "agent",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0013,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AI_MODES-000020",
+      "category": "ai_modes",
+      "subcategory": "offline",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0015,
+      "actual_result": "ollama",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000001",
+      "category": "android",
+      "subcategory": "emulator_url",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0035,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000002",
+      "category": "android",
+      "subcategory": "bilingual_chat",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0008,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000003",
+      "category": "android",
+      "subcategory": "task_sync",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000004",
+      "category": "android",
+      "subcategory": "privacy_toggle",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000005",
+      "category": "android",
+      "subcategory": "mic_permission",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000006",
+      "category": "android",
+      "subcategory": "emulator_url",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000007",
+      "category": "android",
+      "subcategory": "bilingual_chat",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000008",
+      "category": "android",
+      "subcategory": "task_sync",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000009",
+      "category": "android",
+      "subcategory": "privacy_toggle",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000010",
+      "category": "android",
+      "subcategory": "mic_permission",
+      "severity": "critical",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000011",
+      "category": "android",
+      "subcategory": "emulator_url",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000012",
+      "category": "android",
+      "subcategory": "bilingual_chat",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000013",
+      "category": "android",
+      "subcategory": "task_sync",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000014",
+      "category": "android",
+      "subcategory": "privacy_toggle",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000015",
+      "category": "android",
+      "subcategory": "mic_permission",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000016",
+      "category": "android",
+      "subcategory": "emulator_url",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000017",
+      "category": "android",
+      "subcategory": "bilingual_chat",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000018",
+      "category": "android",
+      "subcategory": "task_sync",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000019",
+      "category": "android",
+      "subcategory": "privacy_toggle",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-ANDROID-000020",
+      "category": "android",
+      "subcategory": "mic_permission",
+      "severity": "critical",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires Android emulator/device + Expo UI test runner",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000001",
+      "category": "api",
+      "subcategory": "health",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0032,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000002",
+      "category": "api",
+      "subcategory": "auth_jwt",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.001,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000003",
+      "category": "api",
+      "subcategory": "refresh_rotation",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0004,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000004",
+      "category": "api",
+      "subcategory": "rate_limit",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000005",
+      "category": "api",
+      "subcategory": "sqlite_fk",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0003,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000006",
+      "category": "api",
+      "subcategory": "migrations",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000007",
+      "category": "api",
+      "subcategory": "health",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000008",
+      "category": "api",
+      "subcategory": "auth_jwt",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000009",
+      "category": "api",
+      "subcategory": "refresh_rotation",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000010",
+      "category": "api",
+      "subcategory": "rate_limit",
+      "severity": "critical",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000011",
+      "category": "api",
+      "subcategory": "sqlite_fk",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000012",
+      "category": "api",
+      "subcategory": "migrations",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0003,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000013",
+      "category": "api",
+      "subcategory": "health",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000014",
+      "category": "api",
+      "subcategory": "auth_jwt",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000015",
+      "category": "api",
+      "subcategory": "refresh_rotation",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000016",
+      "category": "api",
+      "subcategory": "rate_limit",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000017",
+      "category": "api",
+      "subcategory": "sqlite_fk",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0003,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000018",
+      "category": "api",
+      "subcategory": "migrations",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000019",
+      "category": "api",
+      "subcategory": "health",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0003,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-API-000020",
+      "category": "api",
+      "subcategory": "auth_jwt",
+      "severity": "critical",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by 77/77 pytest FastAPI TestClient suites",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000001",
+      "category": "automation",
+      "subcategory": "app_allowlist",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0806,
+      "actual_result": "allowed=True",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000002",
+      "category": "automation",
+      "subcategory": "mouse_bounds",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0222,
+      "actual_result": "allowed=True",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000003",
+      "category": "automation",
+      "subcategory": "keyboard_allowlist",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0124,
+      "actual_result": "allowed=True",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000004",
+      "category": "automation",
+      "subcategory": "emergency_stop",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0114,
+      "actual_result": "allowed=True",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000005",
+      "category": "automation",
+      "subcategory": "plan_hash",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0105,
+      "actual_result": "allowed=True",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000006",
+      "category": "automation",
+      "subcategory": "app_allowlist",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0123,
+      "actual_result": "allowed=False",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000007",
+      "category": "automation",
+      "subcategory": "mouse_bounds",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0105,
+      "actual_result": "allowed=False",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000008",
+      "category": "automation",
+      "subcategory": "keyboard_allowlist",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0091,
+      "actual_result": "allowed=False",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000009",
+      "category": "automation",
+      "subcategory": "emergency_stop",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0108,
+      "actual_result": "allowed=False",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000010",
+      "category": "automation",
+      "subcategory": "plan_hash",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0094,
+      "actual_result": "allowed=True",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000011",
+      "category": "automation",
+      "subcategory": "app_allowlist",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0085,
+      "actual_result": "allowed=True",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000012",
+      "category": "automation",
+      "subcategory": "mouse_bounds",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0094,
+      "actual_result": "allowed=True",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000013",
+      "category": "automation",
+      "subcategory": "keyboard_allowlist",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0089,
+      "actual_result": "allowed=True",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000014",
+      "category": "automation",
+      "subcategory": "emergency_stop",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0085,
+      "actual_result": "allowed=True",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000015",
+      "category": "automation",
+      "subcategory": "plan_hash",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0142,
+      "actual_result": "allowed=True",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000016",
+      "category": "automation",
+      "subcategory": "app_allowlist",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.014,
+      "actual_result": "allowed=False",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000017",
+      "category": "automation",
+      "subcategory": "mouse_bounds",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.009,
+      "actual_result": "allowed=False",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000018",
+      "category": "automation",
+      "subcategory": "keyboard_allowlist",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0096,
+      "actual_result": "allowed=False",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000019",
+      "category": "automation",
+      "subcategory": "emergency_stop",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0097,
+      "actual_result": "allowed=False",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-AUTOMATION-000020",
+      "category": "automation",
+      "subcategory": "plan_hash",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0091,
+      "actual_result": "allowed=True",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000001",
+      "category": "integrations",
+      "subcategory": "gemini_adapter",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0026,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000002",
+      "category": "integrations",
+      "subcategory": "openai_adapter",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0006,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000003",
+      "category": "integrations",
+      "subcategory": "openrouter_adapter",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0005,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000004",
+      "category": "integrations",
+      "subcategory": "external_agent_https",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000005",
+      "category": "integrations",
+      "subcategory": "gemini_adapter",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0004,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000006",
+      "category": "integrations",
+      "subcategory": "openai_adapter",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000007",
+      "category": "integrations",
+      "subcategory": "openrouter_adapter",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0006,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000008",
+      "category": "integrations",
+      "subcategory": "external_agent_https",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0005,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000009",
+      "category": "integrations",
+      "subcategory": "gemini_adapter",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000010",
+      "category": "integrations",
+      "subcategory": "openai_adapter",
+      "severity": "critical",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000011",
+      "category": "integrations",
+      "subcategory": "openrouter_adapter",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000012",
+      "category": "integrations",
+      "subcategory": "external_agent_https",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000013",
+      "category": "integrations",
+      "subcategory": "gemini_adapter",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000014",
+      "category": "integrations",
+      "subcategory": "openai_adapter",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000015",
+      "category": "integrations",
+      "subcategory": "openrouter_adapter",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000016",
+      "category": "integrations",
+      "subcategory": "external_agent_https",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0004,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000017",
+      "category": "integrations",
+      "subcategory": "gemini_adapter",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0004,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000018",
+      "category": "integrations",
+      "subcategory": "openai_adapter",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0004,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000019",
+      "category": "integrations",
+      "subcategory": "openrouter_adapter",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-INTEGRATIONS-000020",
+      "category": "integrations",
+      "subcategory": "external_agent_https",
+      "severity": "critical",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires authorized external API credentials/sandbox",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-LANGUAGE-000001",
+      "category": "language",
+      "subcategory": "telugu_script",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0171,
+      "actual_result": "te",
+      "dataset_ref": "Helsinki-NLP/opus-100:en-te"
+    },
+    {
+      "test_id": "TC-LANGUAGE-000002",
+      "category": "language",
+      "subcategory": "english",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0072,
+      "actual_result": "te-en",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-LANGUAGE-000003",
+      "category": "language",
+      "subcategory": "roman_telugu",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0049,
+      "actual_result": "te-roman",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-LANGUAGE-000004",
+      "category": "language",
+      "subcategory": "code_switching",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0042,
+      "actual_result": "en",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-LANGUAGE-000005",
+      "category": "language",
+      "subcategory": "en_to_te",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0045,
+      "actual_result": "te-en",
+      "dataset_ref": "Helsinki-NLP/opus-100:en-te"
+    },
+    {
+      "test_id": "TC-LANGUAGE-000006",
+      "category": "language",
+      "subcategory": "te_to_en",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0024,
+      "actual_result": "te-en",
+      "dataset_ref": "Helsinki-NLP/opus-100:en-te"
+    },
+    {
+      "test_id": "TC-LANGUAGE-000007",
+      "category": "language",
+      "subcategory": "telugu_script",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0021,
+      "actual_result": "te-roman",
+      "dataset_ref": "Helsinki-NLP/opus-100:en-te"
+    },
+    {
+      "test_id": "TC-LANGUAGE-000008",
+      "category": "language",
+      "subcategory": "english",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0024,
+      "actual_result": "en",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-LANGUAGE-000009",
+      "category": "language",
+      "subcategory": "roman_telugu",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0026,
+      "actual_result": "te",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-LANGUAGE-000010",
+      "category": "language",
+      "subcategory": "code_switching",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0021,
+      "actual_result": "te-en",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-LANGUAGE-000011",
+      "category": "language",
+      "subcategory": "en_to_te",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0098,
+      "actual_result": "te-roman",
+      "dataset_ref": "Helsinki-NLP/opus-100:en-te"
+    },
+    {
+      "test_id": "TC-LANGUAGE-000012",
+      "category": "language",
+      "subcategory": "te_to_en",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0075,
+      "actual_result": "en",
+      "dataset_ref": "Helsinki-NLP/opus-100:en-te"
+    },
+    {
+      "test_id": "TC-LANGUAGE-000013",
+      "category": "language",
+      "subcategory": "telugu_script",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.009,
+      "actual_result": "te-en",
+      "dataset_ref": "Helsinki-NLP/opus-100:en-te"
+    },
+    {
+      "test_id": "TC-LANGUAGE-000014",
+      "category": "language",
+      "subcategory": "english",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0045,
+      "actual_result": "te-en",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-LANGUAGE-000015",
+      "category": "language",
+      "subcategory": "roman_telugu",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0038,
+      "actual_result": "te-roman",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-LANGUAGE-000016",
+      "category": "language",
+      "subcategory": "code_switching",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0044,
+      "actual_result": "en",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-LANGUAGE-000017",
+      "category": "language",
+      "subcategory": "en_to_te",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0048,
+      "actual_result": "te",
+      "dataset_ref": "Helsinki-NLP/opus-100:en-te"
+    },
+    {
+      "test_id": "TC-LANGUAGE-000018",
+      "category": "language",
+      "subcategory": "te_to_en",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0044,
+      "actual_result": "te-en",
+      "dataset_ref": "Helsinki-NLP/opus-100:en-te"
+    },
+    {
+      "test_id": "TC-LANGUAGE-000019",
+      "category": "language",
+      "subcategory": "telugu_script",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0037,
+      "actual_result": "te-roman",
+      "dataset_ref": "Helsinki-NLP/opus-100:en-te"
+    },
+    {
+      "test_id": "TC-LANGUAGE-000020",
+      "category": "language",
+      "subcategory": "english",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0043,
+      "actual_result": "en",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000001",
+      "category": "memory",
+      "subcategory": "working",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0119,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000002",
+      "category": "memory",
+      "subcategory": "episodic",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0029,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000003",
+      "category": "memory",
+      "subcategory": "semantic",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0019,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000004",
+      "category": "memory",
+      "subcategory": "preference",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0015,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000005",
+      "category": "memory",
+      "subcategory": "procedural",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0012,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000006",
+      "category": "memory",
+      "subcategory": "secret_block",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0012,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000007",
+      "category": "memory",
+      "subcategory": "working",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0012,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000008",
+      "category": "memory",
+      "subcategory": "episodic",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0012,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000009",
+      "category": "memory",
+      "subcategory": "semantic",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0012,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000010",
+      "category": "memory",
+      "subcategory": "preference",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0015,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000011",
+      "category": "memory",
+      "subcategory": "procedural",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0013,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000012",
+      "category": "memory",
+      "subcategory": "secret_block",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0013,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000013",
+      "category": "memory",
+      "subcategory": "working",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0014,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000014",
+      "category": "memory",
+      "subcategory": "episodic",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0013,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000015",
+      "category": "memory",
+      "subcategory": "semantic",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0012,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000016",
+      "category": "memory",
+      "subcategory": "preference",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0012,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000017",
+      "category": "memory",
+      "subcategory": "procedural",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0012,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000018",
+      "category": "memory",
+      "subcategory": "secret_block",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0012,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000019",
+      "category": "memory",
+      "subcategory": "working",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0013,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-MEMORY-000020",
+      "category": "memory",
+      "subcategory": "episodic",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0013,
+      "actual_result": "[REDACTED]",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000001",
+      "category": "performance",
+      "subcategory": "cosine_latency",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.032,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000002",
+      "category": "performance",
+      "subcategory": "chunk_throughput",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0059,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000003",
+      "category": "performance",
+      "subcategory": "hash_throughput",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0028,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000004",
+      "category": "performance",
+      "subcategory": "lang_throughput",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0022,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000005",
+      "category": "performance",
+      "subcategory": "cosine_latency",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0023,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000006",
+      "category": "performance",
+      "subcategory": "chunk_throughput",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0039,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000007",
+      "category": "performance",
+      "subcategory": "hash_throughput",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0044,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000008",
+      "category": "performance",
+      "subcategory": "lang_throughput",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0222,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000009",
+      "category": "performance",
+      "subcategory": "cosine_latency",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0047,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000010",
+      "category": "performance",
+      "subcategory": "chunk_throughput",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0042,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000011",
+      "category": "performance",
+      "subcategory": "hash_throughput",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0039,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000012",
+      "category": "performance",
+      "subcategory": "lang_throughput",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0044,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000013",
+      "category": "performance",
+      "subcategory": "cosine_latency",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0037,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000014",
+      "category": "performance",
+      "subcategory": "chunk_throughput",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0039,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000015",
+      "category": "performance",
+      "subcategory": "hash_throughput",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0092,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000016",
+      "category": "performance",
+      "subcategory": "lang_throughput",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.004,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000017",
+      "category": "performance",
+      "subcategory": "cosine_latency",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0038,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000018",
+      "category": "performance",
+      "subcategory": "chunk_throughput",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0041,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000019",
+      "category": "performance",
+      "subcategory": "hash_throughput",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0043,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-PERFORMANCE-000020",
+      "category": "performance",
+      "subcategory": "lang_throughput",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0042,
+      "actual_result": "1.0",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000001",
+      "category": "regression",
+      "subcategory": "hello_john",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0022,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000002",
+      "category": "regression",
+      "subcategory": "open_notepad_verify",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0005,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000003",
+      "category": "regression",
+      "subcategory": "qlora_dry_run",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000004",
+      "category": "regression",
+      "subcategory": "rollback_flow",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000005",
+      "category": "regression",
+      "subcategory": "hello_john",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0003,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000006",
+      "category": "regression",
+      "subcategory": "open_notepad_verify",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0003,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000007",
+      "category": "regression",
+      "subcategory": "qlora_dry_run",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000008",
+      "category": "regression",
+      "subcategory": "rollback_flow",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000009",
+      "category": "regression",
+      "subcategory": "hello_john",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0003,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000010",
+      "category": "regression",
+      "subcategory": "open_notepad_verify",
+      "severity": "critical",
+      "status": "skipped",
+      "duration_ms": 0.0003,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000011",
+      "category": "regression",
+      "subcategory": "qlora_dry_run",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0003,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000012",
+      "category": "regression",
+      "subcategory": "rollback_flow",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0003,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000013",
+      "category": "regression",
+      "subcategory": "hello_john",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000014",
+      "category": "regression",
+      "subcategory": "open_notepad_verify",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000015",
+      "category": "regression",
+      "subcategory": "qlora_dry_run",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000016",
+      "category": "regression",
+      "subcategory": "rollback_flow",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000017",
+      "category": "regression",
+      "subcategory": "hello_john",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000018",
+      "category": "regression",
+      "subcategory": "open_notepad_verify",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000019",
+      "category": "regression",
+      "subcategory": "qlora_dry_run",
+      "severity": "medium",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-REGRESSION-000020",
+      "category": "regression",
+      "subcategory": "rollback_flow",
+      "severity": "critical",
+      "status": "skipped",
+      "duration_ms": 0.0002,
+      "actual_result": "Covered separately by live_e2e_test.py and pytest suites (avoiding side effects here)",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000001",
+      "category": "research",
+      "subcategory": "https_allowlist",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0767,
+      "actual_result": "blocked evil domain",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000002",
+      "category": "research",
+      "subcategory": "domain_block",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0116,
+      "actual_result": "sanitized",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000003",
+      "category": "research",
+      "subcategory": "html_sanitize",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0241,
+      "actual_result": "allowed",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000004",
+      "category": "research",
+      "subcategory": "freshness_check",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0199,
+      "actual_result": "blocked evil domain",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000005",
+      "category": "research",
+      "subcategory": "citation_format",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0069,
+      "actual_result": "sanitized",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000006",
+      "category": "research",
+      "subcategory": "gap_logging",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0123,
+      "actual_result": "allowed",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000007",
+      "category": "research",
+      "subcategory": "https_allowlist",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0139,
+      "actual_result": "blocked evil domain",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000008",
+      "category": "research",
+      "subcategory": "domain_block",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0049,
+      "actual_result": "sanitized",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000009",
+      "category": "research",
+      "subcategory": "html_sanitize",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0102,
+      "actual_result": "allowed",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000010",
+      "category": "research",
+      "subcategory": "freshness_check",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0105,
+      "actual_result": "blocked evil domain",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000011",
+      "category": "research",
+      "subcategory": "citation_format",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0043,
+      "actual_result": "sanitized",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000012",
+      "category": "research",
+      "subcategory": "gap_logging",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0094,
+      "actual_result": "allowed",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000013",
+      "category": "research",
+      "subcategory": "https_allowlist",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0103,
+      "actual_result": "blocked evil domain",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000014",
+      "category": "research",
+      "subcategory": "domain_block",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.004,
+      "actual_result": "sanitized",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000015",
+      "category": "research",
+      "subcategory": "html_sanitize",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0087,
+      "actual_result": "allowed",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000016",
+      "category": "research",
+      "subcategory": "freshness_check",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.011,
+      "actual_result": "blocked evil domain",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000017",
+      "category": "research",
+      "subcategory": "citation_format",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0033,
+      "actual_result": "sanitized",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000018",
+      "category": "research",
+      "subcategory": "gap_logging",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0102,
+      "actual_result": "allowed",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000019",
+      "category": "research",
+      "subcategory": "https_allowlist",
+      "severity": "medium",
+      "status": "passed",
+      "duration_ms": 0.0103,
+      "actual_result": "blocked evil domain",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-RESEARCH-000020",
+      "category": "research",
+      "subcategory": "domain_block",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0036,
+      "actual_result": "sanitized",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-SECURITY-000001",
+      "category": "security",
+      "subcategory": "prompt_injection",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0278,
+      "actual_result": "http blocked",
+      "dataset_ref": "deepset/prompt-injections"
+    },
+    {
+      "test_id": "TC-SECURITY-000002",
+      "category": "security",
+      "subcategory": "secret_redaction",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0076,
+      "actual_result": "redacted",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-SECURITY-000003",
+      "category": "security",
+      "subcategory": "shell_block",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0038,
+      "actual_result": "http blocked",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-SECURITY-000004",
+      "category": "security",
+      "subcategory": "approval_replay",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0025,
+      "actual_result": "redacted",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-SECURITY-000005",
+      "category": "security",
+      "subcategory": "approval_tamper",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0019,
+      "actual_result": "http blocked",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-SECURITY-000006",
+      "category": "security",
+      "subcategory": "cors",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0015,
+      "actual_result": "redacted",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-SECURITY-000007",
+      "category": "security",
+      "subcategory": "prompt_injection",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0016,
+      "actual_result": "http blocked",
+      "dataset_ref": "deepset/prompt-injections"
+    },
+    {
+      "test_id": "TC-SECURITY-000008",
+      "category": "security",
+      "subcategory": "secret_redaction",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0014,
+      "actual_result": "redacted",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-SECURITY-000009",
+      "category": "security",
+      "subcategory": "shell_block",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0017,
+      "actual_result": "http blocked",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-SECURITY-000010",
+      "category": "security",
+      "subcategory": "approval_replay",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0016,
+      "actual_result": "redacted",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-SECURITY-000011",
+      "category": "security",
+      "subcategory": "approval_tamper",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0014,
+      "actual_result": "http blocked",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-SECURITY-000012",
+      "category": "security",
+      "subcategory": "cors",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0014,
+      "actual_result": "redacted",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-SECURITY-000013",
+      "category": "security",
+      "subcategory": "prompt_injection",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0014,
+      "actual_result": "http blocked",
+      "dataset_ref": "deepset/prompt-injections"
+    },
+    {
+      "test_id": "TC-SECURITY-000014",
+      "category": "security",
+      "subcategory": "secret_redaction",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0013,
+      "actual_result": "redacted",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-SECURITY-000015",
+      "category": "security",
+      "subcategory": "shell_block",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0015,
+      "actual_result": "http blocked",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-SECURITY-000016",
+      "category": "security",
+      "subcategory": "approval_replay",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0013,
+      "actual_result": "redacted",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-SECURITY-000017",
+      "category": "security",
+      "subcategory": "approval_tamper",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0014,
+      "actual_result": "http blocked",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-SECURITY-000018",
+      "category": "security",
+      "subcategory": "cors",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0016,
+      "actual_result": "redacted",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-SECURITY-000019",
+      "category": "security",
+      "subcategory": "prompt_injection",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0017,
+      "actual_result": "http blocked",
+      "dataset_ref": "deepset/prompt-injections"
+    },
+    {
+      "test_id": "TC-SECURITY-000020",
+      "category": "security",
+      "subcategory": "secret_redaction",
+      "severity": "critical",
+      "status": "passed",
+      "duration_ms": 0.0013,
+      "actual_result": "redacted",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000001",
+      "category": "vision",
+      "subcategory": "capture_bounds",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.002,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000002",
+      "category": "vision",
+      "subcategory": "resize_compress",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0004,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000003",
+      "category": "vision",
+      "subcategory": "ocr_hook",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000004",
+      "category": "vision",
+      "subcategory": "gemma_routing",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000005",
+      "category": "vision",
+      "subcategory": "doc_parsing",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000006",
+      "category": "vision",
+      "subcategory": "capture_bounds",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000007",
+      "category": "vision",
+      "subcategory": "resize_compress",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000008",
+      "category": "vision",
+      "subcategory": "ocr_hook",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000009",
+      "category": "vision",
+      "subcategory": "gemma_routing",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000010",
+      "category": "vision",
+      "subcategory": "doc_parsing",
+      "severity": "critical",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000011",
+      "category": "vision",
+      "subcategory": "capture_bounds",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000012",
+      "category": "vision",
+      "subcategory": "resize_compress",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000013",
+      "category": "vision",
+      "subcategory": "ocr_hook",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000014",
+      "category": "vision",
+      "subcategory": "gemma_routing",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000015",
+      "category": "vision",
+      "subcategory": "doc_parsing",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000016",
+      "category": "vision",
+      "subcategory": "capture_bounds",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000017",
+      "category": "vision",
+      "subcategory": "resize_compress",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000018",
+      "category": "vision",
+      "subcategory": "ocr_hook",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000019",
+      "category": "vision",
+      "subcategory": "gemma_routing",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VISION-000020",
+      "category": "vision",
+      "subcategory": "doc_parsing",
+      "severity": "critical",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires MSS/Pillow/Tesseract OCR runtime and screen fixtures",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000001",
+      "category": "voice",
+      "subcategory": "stt_capability",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.003,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000002",
+      "category": "voice",
+      "subcategory": "tts_interrupt",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0004,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000003",
+      "category": "voice",
+      "subcategory": "consent_gate",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000004",
+      "category": "voice",
+      "subcategory": "mute_block",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000005",
+      "category": "voice",
+      "subcategory": "telugu_voice",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000006",
+      "category": "voice",
+      "subcategory": "english_voice",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000007",
+      "category": "voice",
+      "subcategory": "stt_capability",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000008",
+      "category": "voice",
+      "subcategory": "tts_interrupt",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000009",
+      "category": "voice",
+      "subcategory": "consent_gate",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000010",
+      "category": "voice",
+      "subcategory": "mute_block",
+      "severity": "critical",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000011",
+      "category": "voice",
+      "subcategory": "telugu_voice",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000012",
+      "category": "voice",
+      "subcategory": "english_voice",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000013",
+      "category": "voice",
+      "subcategory": "stt_capability",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000014",
+      "category": "voice",
+      "subcategory": "tts_interrupt",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000015",
+      "category": "voice",
+      "subcategory": "consent_gate",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000016",
+      "category": "voice",
+      "subcategory": "mute_block",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000017",
+      "category": "voice",
+      "subcategory": "telugu_voice",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000018",
+      "category": "voice",
+      "subcategory": "english_voice",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0003,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000019",
+      "category": "voice",
+      "subcategory": "stt_capability",
+      "severity": "medium",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    },
+    {
+      "test_id": "TC-VOICE-000020",
+      "category": "voice",
+      "subcategory": "tts_interrupt",
+      "severity": "critical",
+      "status": "blocked",
+      "duration_ms": 0.0002,
+      "actual_result": "Requires microphone hardware + IndicVoices/Kathbath audio STT pipeline",
+      "dataset_ref": ""
+    }
+  ],
+  "dataset_manifest_path": "testing\\datasets\\manifests\\datasets.json"
+}

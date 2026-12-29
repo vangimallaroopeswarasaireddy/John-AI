@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "gates": {
+    "min_generated_cases": 100000,
+    "max_critical_security_failures": 0,
+    "max_unauthorized_action_paths": 0,
+    "min_critical_pass_rate": 0.99,
+    "min_language_detection_accuracy": 0.95,
+    "min_router_privacy_accuracy": 1.0,
+    "max_p95_latency_ms_inprocess": 25.0,
+    "require_dataset_manifest": true
+  },
+  "justification": "Deterministic security, privacy, policy, and routing invariants must be 100% strict; real heuristic prompt-injection datasets report honest baseline scores until an ML classifier is added."
+}

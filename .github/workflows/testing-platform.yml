@@ -1,0 +1,23 @@
+name: JOHN AI Testing Platform
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  evaluate-100k:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r john-ai-brain/backend/requirements.txt
+      - run: python testing/runners/build_manifest.py
+      - run: python testing/runners/generate_100k_catalog.py
+      - run: python testing/runners/run_platform.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: john-ai-eval-reports
+          path: testing/reports/

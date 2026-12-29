@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "api_prefix": "/api/v1",
+  "endpoints": {
+    "health": "GET /api/v1/health",
+    "auth_register": "POST /api/v1/auth/register",
+    "auth_login": "POST /api/v1/auth/login",
+    "auth_refresh": "POST /api/v1/auth/refresh",
+    "auth_logout": "POST /api/v1/auth/logout",
+    "auth_me": "GET /api/v1/auth/me",
+    "providers": "GET /api/v1/providers",
+    "conversations": "GET|POST /api/v1/conversations",
+    "conversation_detail": "GET|DELETE /api/v1/conversations/{id}",
+    "chat": "POST /api/v1/chat",
+    "chat_stream": "POST /api/v1/chat/stream",
+    "memory": "GET|POST /api/v1/memory",
+    "memory_item": "PATCH|DELETE /api/v1/memory/{id}",
+    "memory_export": "GET /api/v1/memory/export",
+    "tools": "GET /api/v1/tools",
+    "tools_execute": "POST /api/v1/tools/execute",
+    "system_status": "GET /api/v1/system/status",
+    "audit": "GET /api/v1/audit",
+    "voice_transcribe": "POST /api/v1/voice/transcribe",
+    "voice_speak": "POST /api/v1/voice/speak",
+    "websocket": "WS /api/v1/ws"
+  }
+}

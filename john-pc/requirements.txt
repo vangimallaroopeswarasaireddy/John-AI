@@ -1,0 +1,49 @@
+# ============================================================
+# John Hybrid Windows 11 AI PC Assistant (Dell G15 5530)
+# Python 3.12.10 | RTX 3050 6 GB VRAM | 16 GB DDR5
+# ============================================================
+
+# --- Phase 2: Core Local Agent & System Monitoring ---
+ollama>=0.6.0
+psutil>=6.0.0
+
+# --- Phase 3: Safe Continual Web RAG (SQLite FTS5 + sqlite-vec) ---
+trafilatura>=2.0.0
+sqlite-vec>=0.1.6
+
+# --- Phase 4: Automated Updater & Windows 11 Toast Alerts ---
+win11toast>=0.36.0
+
+# --- Phase 5: Unified Hybrid Offline/Online Client ---
+openai>=1.60.0
+python-dotenv>=1.0.1
+
+# --- Phase 6: Offline Voice Loop (Install when starting Phase 6) ---
+# Pin sounddevice==0.5.3 on Windows to avoid PortAudio cleanup warnings
+# sounddevice==0.5.3
+# numpy>=1.26.0
+# scipy>=1.13.0
+# faster-whisper>=1.1.0
+# kokoro-onnx>=0.4.0
+# soundfile>=0.12.1
+# openWakeWord>=0.6.0
+# PyAudioWPatch>=0.2.12
+
+# --- Phase 7: Extended Safe Windows UI Control (Install when starting Phase 7) ---
+# pywinauto>=0.6.9
+# PyAutoGUI>=0.9.54
+# pynput>=1.7.7
+# pycaw>=20240210
+# comtypes>=1.4.0
+# screen-brightness-control>=0.23.0
+# mss>=9.0.2
+# pyperclip>=1.9.0
+# watchdog>=5.0.0
+
+# --- Phase 8: Unit Testing ---
+pytest>=8.2.0
+
+# --- Phase 9: Optional Desktop HUD Bridge ---
+# fastapi>=0.115.0
+# uvicorn[standard]>=0.30.0
+# websockets>=12.0

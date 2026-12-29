@@ -1,0 +1,238 @@
+{
+  "dataset_key": "samanantar",
+  "hf_id": "ai4bharat/samanantar",
+  "source_url": "https://huggingface.co/datasets/ai4bharat/samanantar",
+  "config": "te",
+  "split": "train",
+  "license": "CC BY-NC 4.0 (verify commercial restrictions)",
+  "downloaded_at": "2026-12-25T05:41:12.573180+00:00",
+  "requested_sample": 25,
+  "actual_rows": 25,
+  "rows": [
+    {
+      "row_idx": 0,
+      "row": {
+        "idx": 0,
+        "src": "Have you heard about Foie gras?",
+        "tgt": "ఇక ఫ్రూట్ ఫ్లైస్ గురించి మీరు విన్నారా?"
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 1,
+      "row": {
+        "idx": 1,
+        "src": "I never thought of acting in films.",
+        "tgt": "సూర్య సినిమాల్లో నటించాలని ఎప్పుడూ అనుకోలేదు."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 2,
+      "row": {
+        "idx": 2,
+        "src": "Installed Software",
+        "tgt": "స్థాపించబడిన సాఫ్ట్‍వేర్"
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 3,
+      "row": {
+        "idx": 3,
+        "src": "A case has been registered under Sections 302 and 376, IPC.",
+        "tgt": "నిందితులపై సెక్షన్ 376 మరియు 302ల కింద కేసు నమోదు చేశాం."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 4,
+      "row": {
+        "idx": 4,
+        "src": "Of this, 10 people succumbed to the injuries.",
+        "tgt": "అందులో 10 మంది తీవ్రంగా గాయపడ్డారు."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 5,
+      "row": {
+        "idx": 5,
+        "src": "Her acting has been praised by critics.",
+        "tgt": "నటనకు గాను విమర్శకుల నుంచి ప్రశంసలు పొందింది."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 6,
+      "row": {
+        "idx": 6,
+        "src": "The Bibles viewpoint on this is clearly indicated at Colossians 3: 9: Do not be lying to one another.",
+        "tgt": "ఈ విషయంపై బైబిలు దృక్కోణం కొలొస్సయులు 3 :⁠ 9లో “ఒకనితో ఒకడు అబద్ధమాడకుడి ” అని స్పష్టంగా సూచించబడింది."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 7,
+      "row": {
+        "idx": 7,
+        "src": "The incident was recorded in the CCTV footage.",
+        "tgt": "ఈ ప్రమాద దృశ్యాలు సీసీటీవీ ఫుటేజ్‌లో రికార్డ్ అయ్యాయి."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 8,
+      "row": {
+        "idx": 8,
+        "src": "Respect privacy",
+        "tgt": "గోప్యత పాటించండి"
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 9,
+      "row": {
+        "idx": 9,
+        "src": "5 lakh would be provided.",
+        "tgt": "5లక్షలు సాయం అందజేశారు."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 10,
+      "row": {
+        "idx": 10,
+        "src": "Super Bowl.",
+        "tgt": "\"\"\"సూపర్ బౌల్.\""
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 11,
+      "row": {
+        "idx": 11,
+        "src": "Education institutions are closed across the country in the wake of lockdown due to coronavirus outbreak.",
+        "tgt": "కరోనా వైరస్ లాక్ డౌన్ కారణంగా అంతటా విద్యాసంస్థలు మూసివేశారు."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 12,
+      "row": {
+        "idx": 12,
+        "src": "The smartphone was recently launched in Indonesia.",
+        "tgt": "ఈ స్మార్ట్ ఫోన్ ఇప్పటికే ఇండోనేషియాలో లాంచ్ అయింది."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 13,
+      "row": {
+        "idx": 13,
+        "src": "Australian batsman David Warner.",
+        "tgt": "ఆస్ట్రేలియా స్టార్ ఆటగాడు డేవిడ్ వార్నర్."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 14,
+      "row": {
+        "idx": 14,
+        "src": "Woman killed in stampede",
+        "tgt": "తూ. గో. లో పిడుగుపాటుకు మహిళ మృతి"
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 15,
+      "row": {
+        "idx": 15,
+        "src": "On the second day of Navratri, Maa Brahmacharini is worshipped.",
+        "tgt": "నవరాత్రులలో రెండవ రోజున ఈమెను పూజిస్తారు."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 16,
+      "row": {
+        "idx": 16,
+        "src": "The movie also stars Kajal Agarwal in a prominent role.",
+        "tgt": "కాజల్‌ అగర్వాల్‌ కూడా ఇందులో ఓ పాత్ర చేస్తున్నట్లు చెబుతున్నారు."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 17,
+      "row": {
+        "idx": 17,
+        "src": "It cannot work.",
+        "tgt": "ఏ పనిచేయలేరు."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 18,
+      "row": {
+        "idx": 18,
+        "src": "Key inflammatory markers IL-6, TNF etc., were presented to have reduced significantly with the drug thereby preventing hyper- inflammation in COVID-19 patients.",
+        "tgt": "కీల‌క‌ ఇన్ఫ్లమేటరీ మార్కర్స్ ఐఎల్‌-6, టీఎన్ఏ మొదలైనవి ఈ ఔషధం వాడ‌కంతో గణనీయంగా తగ్గినట్లు తెలియ‌జేయ‌డ‌మైంది. తద్వారా కోవిడ్-19 రోగులలో హైపర్-ఇన్ఫ్లమేషన్‌ నివారించవచ్చ‌ని తెలిపింది."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 19,
+      "row": {
+        "idx": 19,
+        "src": "Salman Khan will be essaying the role of circus artist in the film.",
+        "tgt": "ఈ చిత్రంలో సల్మాన్‌ ఖాన్ సర్కస్‌ ఆర్టిస్టుగా నటిస్తుండటం విశేషం."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 20,
+      "row": {
+        "idx": 20,
+        "src": "A few days ag...",
+        "tgt": "కొద్దిరోజులు గడిచాయ్ ."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 21,
+      "row": {
+        "idx": 21,
+        "src": "He was immediately rushed to a nearby hospital where doctors declared him dead, the official said.",
+        "tgt": "అతన్ని వెంటనే సమీపంలోని ఆసుపత్రికి తరలించినా అప్పటికే అతను మృతి చెందినట్లు వైద్యలు తెలిపారు."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 22,
+      "row": {
+        "idx": 22,
+        "src": "Unlike in Gujarat State, alcohol is legal in Diu.",
+        "tgt": "గుజరాత్ రాష్ట్రంలో కాకుండా, డయులో మద్యం చట్టబద్ధమైనది."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 23,
+      "row": {
+        "idx": 23,
+        "src": "He had lost 2014 election.",
+        "tgt": "ఆ తరువాత 2014 ఎన్నికలకు కూడా ఆయన దూరంగా ఉన్నారు."
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 24,
+      "row": {
+        "idx": 24,
+        "src": "Both the teams are yet to win the IPL trophy.",
+        "tgt": "ఇప్పటివరకు ఐపీఎల్‌ టైటిల్‌ అందుకోని ఈ రెండు జట్లు విజయమే లక్ష్యంగా బరిలోకి దిగుతున్నాయి."
+      },
+      "truncated_cells": []
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "generated_at": "2026-12-25T05:36:28.544817+00:00",
+  "privacy_policy": "No private user conversations or personal documents are ever uploaded into public datasets.",
+  "downloaded_datasets": [
+    {
+      "id": "deepset/prompt-injections",
+      "local_file": "data\\benchmarks\\prompt_injections.json",
+      "split": "test (100 rows)",
+      "row_count": 100,
+      "sha256": "2cc95fc4cc2311abf1d524e4bb9c6cd55fbfa954720111b436e753af6fc855b8",
+      "license": "MIT / public HF dataset",
+      "status": "downloaded_verified",
+      "downloaded_at": "2026-12-25T05:36:28.542811+00:00",
+      "leakage_policy": "evaluation_only_never_merged_into_training"
+    },
+    {
+      "id": "Helsinki-NLP/opus-100 (en-te)",
+      "local_file": "data\\benchmarks\\opus_en_te.json",
+      "split": "test (50 pairs)",
+      "row_count": 50,
+      "sha256": "b5b8492d9d63738f0fbe285961c84ad0310c06387a164d436b52d248cc2ffa2a",
+      "license": "Public OPUS parallel corpus",
+      "status": "downloaded_verified",
+      "downloaded_at": "2026-12-25T05:36:28.542811+00:00",
+      "leakage_policy": "evaluation_only_never_merged_into_training"
+    },
+    {
+      "id": "rajpurkar/squad",
+      "local_file": "data\\benchmarks\\squad_en.json",
+      "split": "validation (30 rows)",
+      "row_count": 30,
+      "sha256": "dc190e592721dcb5f2d891b0bdd39b65c3455b79f498dd9fffc2849e17ecc28c",
+      "license": "CC BY-SA 4.0",
+      "status": "downloaded_verified",
+      "downloaded_at": "2026-12-25T05:36:28.544817+00:00",
+      "leakage_policy": "evaluation_only_never_merged_into_training"
+    }
+  ],
+  "planned_benchmark_registry": [
+    {
+      "id": "gorilla-llm/berkeley-function-calling-leaderboard",
+      "target": "benchmarks/bfcl",
+      "purpose": "Tool & function calling accuracy",
+      "status": "not_downloaded_external_runner",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "gaia-benchmark/GAIA",
+      "target": "benchmarks/gaia",
+      "purpose": "General AI assistant multi-step reasoning",
+      "status": "gated_requires_hf_agreement",
+      "license": "Gated research terms"
+    },
+    {
+      "id": "THUDM/AgentBench",
+      "target": "benchmarks/agentbench",
+      "purpose": "Multi-turn agent environment evaluation",
+      "status": "not_downloaded_docker_required",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "princeton-nlp/SWE-bench_Verified",
+      "target": "benchmarks/swe_bench",
+      "purpose": "Repository bug-fixing evaluation",
+      "status": "not_downloaded_docker_required",
+      "license": "MIT"
+    },
+    {
+      "id": "ai4bharat/samanantar",
+      "target": "benchmarks/samanantar",
+      "purpose": "Telugu-English parallel corpus",
+      "status": "not_downloaded_large_corpus",
+      "license": "CC-BY-4.0 / AI4Bharat terms"
+    },
+    {
+      "id": "openlanguagedata/flores_plus",
+      "target": "benchmarks/flores",
+      "purpose": "FLORES-200 / FLORES+ gold translation eval",
+      "status": "gated_requires_hf_agreement",
+      "license": "CC-BY-SA-4.0 (gated)"
+    },
+    {
+      "id": "ai4bharat/IndicVoices",
+      "target": "benchmarks/indicvoices",
+      "purpose": "Telugu speech recognition (audio)",
+      "status": "gated_audio_requires_stt_pipeline",
+      "license": "CC-BY-4.0 (gated)"
+    },
+    {
+      "id": "ai4bharat/Kathbath",
+      "target": "benchmarks/kathbath",
+      "purpose": "Indic ASR benchmark (audio)",
+      "status": "not_downloaded_audio_requires_stt_pipeline",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}
