@@ -37,6 +37,7 @@ export type AssistantState = 'idle' | 'listening' | 'thinking' | 'speaking' | 'e
 
 export type ActiveTab =
   | 'hud'
+  | 'voice'
   | 'agent-chat'
   | 'intelligence'
   | 'pc'

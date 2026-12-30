@@ -75,11 +75,27 @@ def _find_tesseract() -> str | None:
     return None
 
 
-def _detect_tesseract_languages(tesseract_bin: str | None) -> list[str]:
+def _resolve_tessdata_dir(tesseract_bin: str | None) -> Path | None:
     if not tesseract_bin:
-        return []
-    tessdata = Path(tesseract_bin).resolve().parent / "tessdata"
-    if not tessdata.is_dir():
+        return None
+    sys_dir = Path(tesseract_bin).resolve().parent / "tessdata"
+    local_app_data = os.getenv("LOCALAPPDATA")
+    user_dir = Path(local_app_data) / "JOHN-AI" / "tessdata" if local_app_data else None
+    sys_langs = {p.stem for p in sys_dir.glob("*.traineddata") if p.stem != "osd"} if sys_dir.is_dir() else set()
+    user_langs = {p.stem for p in user_dir.glob("*.traineddata") if p.stem != "osd"} if user_dir and user_dir.is_dir() else set()
+    # Prefer the user tessdata dir whenever it contains more languages (e.g., eng+tel)
+    if user_dir and user_langs and len(user_langs) >= len(sys_langs) and "tel" in user_langs:
+        return user_dir
+    if sys_dir.is_dir():
+        return sys_dir
+    if user_dir and user_dir.is_dir():
+        return user_dir
+    return None
+
+
+def _detect_tesseract_languages(tesseract_bin: str | None) -> list[str]:
+    tessdata = _resolve_tessdata_dir(tesseract_bin)
+    if not tessdata:
         return []
     langs = sorted(p.stem for p in tessdata.glob("*.traineddata") if p.stem != "osd")
     return langs
@@ -94,6 +110,7 @@ def _try_ocr(data: bytes, language: str = "auto") -> tuple[bool, str]:
         from PIL import Image  # type: ignore[import-untyped]
 
         pytesseract.pytesseract.tesseract_cmd = tesseract_bin
+        tessdata = _resolve_tessdata_dir(tesseract_bin)
         available = set(_detect_tesseract_languages(tesseract_bin))
         if language == "te" and "tel" in available:
             ocr_lang = "tel+eng" if "eng" in available else "tel"
@@ -104,9 +121,21 @@ def _try_ocr(data: bytes, language: str = "auto") -> tuple[bool, str]:
         else:
             ocr_lang = ""
 
-        with Image.open(io.BytesIO(data)) as img:
-            kwargs = {"lang": ocr_lang} if ocr_lang else {}
-            text = str(pytesseract.image_to_string(img, **kwargs)).strip()
+        prev_prefix = os.environ.get("TESSDATA_PREFIX")
+        if tessdata and tessdata != (Path(tesseract_bin).resolve().parent / "tessdata"):
+            os.environ["TESSDATA_PREFIX"] = str(tessdata)
+        try:
+            with Image.open(io.BytesIO(data)) as img:
+                kwargs: dict[str, Any] = {}
+                if ocr_lang:
+                    kwargs["lang"] = ocr_lang
+                text = str(pytesseract.image_to_string(img, **kwargs)).strip()
+        finally:
+            if tessdata and tessdata != (Path(tesseract_bin).resolve().parent / "tessdata"):
+                if prev_prefix is None:
+                    os.environ.pop("TESSDATA_PREFIX", None)
+                else:
+                    os.environ["TESSDATA_PREFIX"] = prev_prefix
         return True, text[:4000]
     except Exception:
         return False, ""

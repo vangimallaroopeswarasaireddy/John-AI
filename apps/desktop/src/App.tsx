@@ -32,6 +32,7 @@ import { PcAgentView } from './components/PcAgentView';
 import { SecurityView } from './components/SecurityView';
 import { SettingsView } from './components/SettingsView';
 import { TasksView } from './components/TasksView';
+import { VoiceView } from './components/VoiceView';
 import { Waveform } from './components/Waveform';
 import { api, getStoredTokens } from './lib/api';
 import { speakText, startRecognition, stopSpeaking } from './lib/voice';
@@ -415,6 +416,7 @@ export function App() {
 
   const navItems: { id: ActiveTab; label: string; icon: typeof Cpu }[] = [
     { id: 'hud', label: 'Command', icon: Cpu },
+    { id: 'voice', label: 'Voice Live', icon: Mic },
     { id: 'agent-chat', label: 'Agent Chat', icon: MessagesSquare },
     { id: 'intelligence', label: 'Intelligence', icon: Network },
     { id: 'pc', label: 'PC Agent', icon: Monitor },
@@ -528,6 +530,8 @@ export function App() {
             <h1 className="text-sm font-semibold tracking-tight text-white">
               {activeTab === 'hud'
                 ? 'Command'
+                : activeTab === 'voice'
+                ? 'Live Voice — Telugu & English'
                 : activeTab === 'agent-chat'
                 ? 'Agent Chat'
                 : activeTab === 'intelligence'
@@ -845,6 +849,25 @@ export function App() {
                     </button>
                   </form>
                 </section>
+              </motion.div>
+            )}
+
+            {activeTab === 'voice' && (
+              <motion.div
+                key="voice"
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0 }}
+                className="h-full"
+              >
+                <VoiceView
+                  selectedProvider={selectedProvider}
+                  selectedModel={selectedModel}
+                  selectedMode={selectedMode}
+                  selectedLanguage={selectedLanguage}
+                  voiceURI={voiceURI}
+                  ownerName={user.full_name || 'Roopeswara'}
+                />
               </motion.div>
             )}
 

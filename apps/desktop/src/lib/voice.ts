@@ -57,6 +57,7 @@ export function speakText(
   text: string,
   options: {
     voiceURI?: string;
+    lang?: string;
     rate?: number;
     onStart?: () => void;
     onEnd?: () => void;
@@ -75,6 +76,9 @@ export function speakText(
   const utterance = new SpeechSynthesisUtterance(clean);
   utterance.rate = options.rate ?? 1.02;
   utterance.pitch = 0.96;
+  if (options.lang) {
+    utterance.lang = options.lang;
+  }
 
   if (options.voiceURI) {
     const matched = window.speechSynthesis.getVoices().find((v) => v.voiceURI === options.voiceURI);
@@ -96,6 +100,8 @@ export function startRecognition(handlers: {
   onTranscript: (text: string, isFinal: boolean) => void;
   onError: (err: string) => void;
   onEnd: () => void;
+  lang?: string;
+  continuous?: boolean;
 }): (() => void) | null {
   const Ctor = getSpeechRecognitionCtor();
   if (!Ctor) {
@@ -104,9 +110,9 @@ export function startRecognition(handlers: {
   }
 
   const rec = new Ctor();
-  rec.continuous = false;
+  rec.continuous = handlers.continuous ?? false;
   rec.interimResults = true;
-  rec.lang = 'en-US';
+  rec.lang = handlers.lang || 'en-IN';
 
   rec.onresult = (event) => {
     let finalText = '';
