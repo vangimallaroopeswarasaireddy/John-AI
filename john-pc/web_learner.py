@@ -30,11 +30,13 @@ EMBED_DIM = 768
 MIN_SQLITE_VERSION = (3, 41, 0)
 
 ALLOWED_DOMAINS: frozenset[str] = frozenset(
-    {"python.org", "docs.python.org", "github.com", "ollama.com"}
+    {"python.org", "docs.python.org", "github.com", "ollama.com", "huggingface.co", "arxiv.org", "rss.arxiv.org"}
 )
 TRUSTED_FEEDS: list[str] = [
     "https://www.python.org/downloads/feed.rss",
     "https://github.com/ollama/ollama/releases.atom",
+    "https://huggingface.co/blog/feed.xml",
+    "https://rss.arxiv.org/rss/cs.AI",
 ]
 AUTO_APPROVE_TRUSTED = False
 MAX_FEED_BYTES = 2_000_000

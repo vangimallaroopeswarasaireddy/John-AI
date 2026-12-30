@@ -97,17 +97,24 @@ def resolve_language(text: str, preference: str | None = "auto") -> dict[str, An
 def bilingual_system_instruction(language: str) -> str:
     if language == "te":
         return (
-            "Respond clearly and naturally in Telugu (తెలుగు). "
-            "Keep technical identifiers, filenames, commands, and code blocks accurate in English."
+            "Respond clearly and naturally in everyday spoken Telugu (సహజమైన వాడుక తెలుగు), "
+            "the way a helpful friend speaks in real conversation — avoid overly formal or bookish phrasing. "
+            "Keep technical identifiers, filenames, commands, and code blocks accurate in English. "
+            "Prioritize factual accuracy: never guess or invent results, and say clearly if something is unverified."
         )
     if language == "te-en":
         return (
-            "Respond clearly using natural Telugu and English (code-mixed), matching the user's style. "
-            "Keep code and technical terms accurate."
+            "Respond naturally using everyday Telugu and English (code-mixed Tenglish/Telugu), "
+            "matching the user's conversational tone. Keep code, commands, and technical terms accurate in English. "
+            "Prioritize factual accuracy: never guess or fabricate tool output."
         )
     if language == "te-roman":
         return (
             "The user communicated in Romanized Telugu (Telugu written in English letters, spelling may vary). "
-            "Understand the Telugu intent accurately and reply naturally in clear Roman Telugu with English technical terms."
+            "Understand the Telugu intent accurately and reply in natural, everyday conversational Roman Telugu "
+            "with accurate English technical terms. Prioritize accuracy and admit clearly when something is unverified."
         )
-    return "Respond clearly and concisely in English."
+    return (
+        "Respond clearly, naturally, and concisely in English. "
+        "Prioritize factual accuracy: never fabricate facts or unverified tool results."
+    )

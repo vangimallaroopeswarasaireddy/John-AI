@@ -8,8 +8,10 @@ from __future__ import annotations
 
 import base64
 import io
+import os
 import shutil
 import struct
+from pathlib import Path
 from typing import Any
 
 import httpx
@@ -56,15 +58,55 @@ def _image_dimensions(data: bytes, fmt: str) -> tuple[int, int] | None:
     return None
 
 
-def _try_ocr(data: bytes) -> tuple[bool, str]:
-    if not shutil.which("tesseract"):
+def _find_tesseract() -> str | None:
+    found = shutil.which("tesseract")
+    if found:
+        return found
+    candidates = [
+        Path(r"C:\Program Files\Tesseract-OCR\tesseract.exe"),
+        Path(r"C:\Program Files (x86)\Tesseract-OCR\tesseract.exe"),
+    ]
+    local_app_data = os.getenv("LOCALAPPDATA")
+    if local_app_data:
+        candidates.append(Path(local_app_data) / "Programs" / "Tesseract-OCR" / "tesseract.exe")
+    for path in candidates:
+        if path.is_file():
+            return str(path)
+    return None
+
+
+def _detect_tesseract_languages(tesseract_bin: str | None) -> list[str]:
+    if not tesseract_bin:
+        return []
+    tessdata = Path(tesseract_bin).resolve().parent / "tessdata"
+    if not tessdata.is_dir():
+        return []
+    langs = sorted(p.stem for p in tessdata.glob("*.traineddata") if p.stem != "osd")
+    return langs
+
+
+def _try_ocr(data: bytes, language: str = "auto") -> tuple[bool, str]:
+    tesseract_bin = _find_tesseract()
+    if not tesseract_bin:
         return False, ""
     try:
         import pytesseract  # type: ignore[import-untyped]
         from PIL import Image  # type: ignore[import-untyped]
 
+        pytesseract.pytesseract.tesseract_cmd = tesseract_bin
+        available = set(_detect_tesseract_languages(tesseract_bin))
+        if language == "te" and "tel" in available:
+            ocr_lang = "tel+eng" if "eng" in available else "tel"
+        elif language == "auto" and "tel" in available and "eng" in available:
+            ocr_lang = "eng+tel"
+        elif "eng" in available:
+            ocr_lang = "eng"
+        else:
+            ocr_lang = ""
+
         with Image.open(io.BytesIO(data)) as img:
-            text = str(pytesseract.image_to_string(img)).strip()
+            kwargs = {"lang": ocr_lang} if ocr_lang else {}
+            text = str(pytesseract.image_to_string(img, **kwargs)).strip()
         return True, text[:4000]
     except Exception:
         return False, ""
@@ -128,6 +170,8 @@ async def _call_gemini_vision(
 
 def vision_capabilities() -> dict[str, Any]:
     settings = get_settings()
+    tesseract_bin = _find_tesseract()
+    ocr_languages = _detect_tesseract_languages(tesseract_bin)
     return {
         "module": "vision",
         "enabled": True,
@@ -137,7 +181,9 @@ def vision_capabilities() -> dict[str, Any]:
         "max_document_bytes": MAX_DOC_BYTES,
         "allowed_image_types": sorted(ALLOWED_IMAGE_TYPES.keys()),
         "allowed_document_extensions": sorted(ALLOWED_DOC_EXTENSIONS),
-        "ocr_available": bool(shutil.which("tesseract")),
+        "ocr_available": bool(tesseract_bin),
+        "ocr_languages": ocr_languages,
+        "telugu_ocr_available": "tel" in ocr_languages,
         "cloud_vision_configured": bool(settings.gemini_api_key.strip()),
     }
 
@@ -178,7 +224,7 @@ async def analyze_upload(
             raise ValueError("Image file header does not match its declared MIME type.")
 
         dims = _image_dimensions(data, fmt)
-        ocr_ok, ocr_text = _try_ocr(data)
+        ocr_ok, ocr_text = _try_ocr(data, language=lang_info["response_language"])
         analysis = ""
         engine = "local_metadata"
 

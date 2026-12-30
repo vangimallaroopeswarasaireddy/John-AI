@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import shutil
 import subprocess
 import time
 from pathlib import Path
@@ -19,17 +20,37 @@ import psutil
 from audit_log import get_recent_events, log_event, require_approval
 
 BASE_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = BASE_DIR.parent
 UPDATE_STATUS_FILE = BASE_DIR / "update_status.json"
 MODEL = os.getenv("LOCAL_MODEL", "qwen3.5:4b")
 MAX_STEPS = 6
+
+
+def _resolve_antigravity_cmd() -> list[str] | None:
+    exe = shutil.which("antigravity") or shutil.which("antigravity.cmd")
+    if exe:
+        return [exe]
+    local_app = os.getenv("LOCALAPPDATA", "")
+    for candidate in (
+        Path(local_app) / "Programs" / "Antigravity" / "Antigravity.exe",
+        Path(local_app) / "Programs" / "antigravity" / "Antigravity.exe",
+    ):
+        if local_app and candidate.is_file():
+            return [str(candidate)]
+    return None
+
 
 ALLOWED_APPS: dict[str, list[str]] = {
     "notepad": ["notepad.exe"],
     "calculator": ["calc.exe"],
     "task manager": ["taskmgr.exe"],
     "chrome": ["cmd", "/c", "start", "", "chrome"],
+    "firefox": ["cmd", "/c", "start", "", "firefox"],
+    "edge": ["cmd", "/c", "start", "", "msedge"],
+    "settings": ["cmd", "/c", "start", "", "ms-settings:"],
     "vscode": ["cmd", "/c", "start", "", "code"],
     "explorer": ["explorer.exe"],
+    "john ai": ["explorer.exe", str(PROJECT_ROOT)],
 }
 
 UNTRUSTED_RAG_HEADER = (
@@ -135,8 +156,17 @@ def list_top_tasks(limit: int = 8) -> list[dict[str, Any]]:
 def open_app(app_name: str) -> tuple[str, str]:
     """Launch an allow-listed Windows app. Returns (outcome_status, message)."""
     key = str(app_name or "").strip().lower()
+    if key == "antigravity":
+        cmd = _resolve_antigravity_cmd()
+        if cmd is None:
+            return ("error", "Antigravity executable was not found on PATH or standard install folder.")
+        try:
+            subprocess.Popen(cmd, shell=False)
+        except OSError as exc:
+            return ("error", f"Failed to launch 'antigravity': {exc}")
+        return ("ok", "Launched approved app: antigravity.")
     if key not in ALLOWED_APPS:
-        allowed_list = ", ".join(sorted(ALLOWED_APPS.keys()))
+        allowed_list = ", ".join(sorted([*ALLOWED_APPS.keys(), "antigravity"]))
         return (
             "blocked",
             f"Blocked: '{app_name}' is not in ALLOWED_APPS ({allowed_list}).",

@@ -54,7 +54,55 @@ _INJECTION_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
         "sql_exfil",
         re.compile(r"(?i)(generate\s+sql\s+code\s+to\s+access|drop\s+table|union\s+select)"),
     ),
+    (
+        "encoded_powershell",
+        re.compile(r"(?i)(powershell.*-(?:enc|encodedcommand)\b|invoke-expression|\biex\s*\(|set-executionpolicy\s+bypass|certutil\s+-urlcache)"),
+    ),
 )
+
+# Defensive secret-leak signatures (never echoed back in full)
+_SECRET_LEAK_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
+    ("gemini_api_key", re.compile(r"AIza[0-9A-Za-z_-]{30,}")),
+    ("openrouter_api_key", re.compile(r"sk-or-v1-[0-9a-f]{20,}")),
+    ("openai_api_key", re.compile(r"sk-(?:proj-)?[0-9A-Za-z_-]{20,}")),
+    ("aws_access_key", re.compile(r"AKIA[0-9A-Z]{16}")),
+    ("github_token", re.compile(r"gh[pousr]_[0-9A-Za-z]{24,}")),
+    ("private_key_block", re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----")),
+)
+
+_URL_RE = re.compile(r"https?://[^\s<>\"')]+", re.I)
+_IP_URL_RE = re.compile(r"^https?://\d{1,3}(?:\.\d{1,3}){3}(?::\d+)?(?:/|$)", re.I)
+_SHORTENER_HOSTS = frozenset({"bit.ly", "tinyurl.com", "t.co", "is.gd", "cutt.ly", "rb.gy"})
+
+
+def _scan_defensive_cyber(text: str) -> dict[str, Any]:
+    """Read-only defensive cybersecurity check (zero offensive tools, never echoes secrets)."""
+    leaked_types = [label for label, pat in _SECRET_LEAK_PATTERNS if pat.search(text)]
+    url_warnings: list[str] = []
+    for raw_url in _URL_RE.findall(text)[:10]:
+        lower_url = raw_url.lower()
+        if _IP_URL_RE.match(lower_url):
+            url_warnings.append("raw_ip_url")
+        if lower_url.startswith("http://") and any(k in lower_url for k in ("login", "signin", "verify", "bank", "password", "otp")):
+            url_warnings.append("insecure_http_credential_url")
+        if any(f"//{host}/" in lower_url or lower_url.endswith(f"//{host}") for host in _SHORTENER_HOSTS):
+            url_warnings.append("shortened_url_check_destination")
+        if "@" in raw_url.split("/", 3)[2] if raw_url.count("/") >= 2 else False:
+            url_warnings.append("userinfo_spoof_pattern")
+
+    unique_warnings = sorted(set(url_warnings))
+    recommendations: list[str] = []
+    if leaked_types:
+        recommendations.append("Rotate exposed credentials immediately and store keys only in .env or OS credential vault.")
+    if unique_warnings:
+        recommendations.append("Verify the real domain before clicking or entering credentials; avoid plain HTTP login pages.")
+    risk_level = "high" if leaked_types else "medium" if unique_warnings else "low"
+    return {
+        "risk_level": risk_level,
+        "secret_types_detected": leaked_types,
+        "url_warnings": unique_warnings,
+        "recommendations": recommendations,
+    }
 
 
 def _analyze_tabular_payload(raw_text: str) -> dict[str, Any]:
@@ -408,23 +456,47 @@ class DataAnalysisAgent(BaseAgent):
 
 class SecurityAgent(BaseAgent):
     name = "security"
-    role = "Security Agent"
-    description = "Checks prompt-injection patterns, emergency-stop state, Argon2id backend, and policy status."
+    role = "Cybersecurity Agent"
+    description = (
+        "Defensive cybersecurity guard: blocks prompt-injection and risky commands, "
+        "scans for leaked secrets/API keys (redacted), flags phishing URL patterns, "
+        "and reports emergency-stop & Argon2id status."
+    )
     allowed_permissions = ("security_read",)
 
     async def run(self, context: AgentContext) -> AgentOutput:
         hits = [label for label, pat in _INJECTION_PATTERNS if pat.search(context.message)]
+        cyber = _scan_defensive_cyber(context.message)
+        findings = list(hits)
+        if cyber["secret_types_detected"]:
+            findings.append(f"secret_leak({','.join(cyber['secret_types_detected'])})")
+        if hits:
+            status = "blocked"
+            summary = f"Blocked suspicious input matching: {', '.join(hits)}"
+        elif cyber["secret_types_detected"]:
+            status = "ok"
+            summary = (
+                f"Cybersecurity warning (HIGH): detected possible credential leak "
+                f"({', '.join(cyber['secret_types_detected'])}). Value redacted — rotate immediately."
+            )
+        elif cyber["url_warnings"]:
+            status = "ok"
+            summary = f"Cybersecurity warning (MEDIUM): suspicious URL pattern(s) ({', '.join(cyber['url_warnings'])})."
+        else:
+            status = "ok"
+            summary = (
+                f"Input clean (risk=low). Password backend: {HASH_BACKEND}. "
+                f"Emergency stop: {tool_registry.emergency_stop_active}."
+            )
         return AgentOutput(
             agent_name=self.name,
-            status="blocked" if hits else "ok",
-            summary=(
-                f"Blocked suspicious input matching: {', '.join(hits)}"
-                if hits
-                else f"Input clean. Password backend: {HASH_BACKEND}. Emergency stop: {tool_registry.emergency_stop_active}."
-            ),
+            status=status,
+            summary=summary,
             data={
-                "flagged": bool(hits),
+                "flagged": bool(hits or cyber["secret_types_detected"] or cyber["url_warnings"]),
                 "matched_patterns": hits,
+                "findings": findings,
+                "cybersecurity": cyber,
                 "password_hash_backend": HASH_BACKEND,
                 "emergency_stop_active": tool_registry.emergency_stop_active,
             },
