@@ -1,5 +1,9 @@
 # JOHN AI
 
+[![JOHN AI CI](https://github.com/vangimallaroopeswarasaireddy/John-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/vangimallaroopeswarasaireddy/John-AI/actions/workflows/ci.yml)
+[![JOHN AI Testing Platform](https://github.com/vangimallaroopeswarasaireddy/John-AI/actions/workflows/testing-platform.yml/badge.svg)](https://github.com/vangimallaroopeswarasaireddy/John-AI/actions/workflows/testing-platform.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+
 ### Your Unified Personal AI Assistant & Local PC Agent | Windows 11 + Android
 
 **JOHN AI** is a modular, privacy-first personal AI assistant uniting **Command Chat** (with automatic local PC/Ollama routing), a Slack-style **Agent Chat** multi-agent workspace, an **Intelligence Hub** (**Plan → Verify Loop**, **Knowledge Graph Memory**, **Scheduled Routines**, **SSRF-Safe Web Research**, **MCP Client Hub**, and **GitHub MCP Auto-Learn**), a **Local Dell G15 PC Agent** (Ollama CUDA GPU, offline Whisper + Kokoro voice, `john-pc` bridge), **10 AI Modes**, **Telugu & English intelligence**, a **12-Agent Coordinator**, **Vision & Document Analysis**, and permission-gated Windows automation behind **one unified FastAPI backend (`:8000`)**.

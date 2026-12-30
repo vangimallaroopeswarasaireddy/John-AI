@@ -100,6 +100,72 @@ export interface AgentRunResult {
   data: Record<string, unknown>;
 }
 
+export interface AgentChatChannel {
+  id: number;
+  slug: string;
+  name: string;
+  description: string;
+  kind: 'channel' | 'dm';
+  members: string[];
+}
+
+export interface AgentChatApproval {
+  id: number;
+  action_title: string;
+  action_details: string;
+  status: 'pending' | 'approved' | 'declined';
+  execution_result: string;
+}
+
+export interface AgentChatMessage {
+  id: number;
+  author_type: 'user' | 'agent' | 'system';
+  author_name: string;
+  content: string;
+  routed_by: string;
+  provider: string;
+  approval: AgentChatApproval | null;
+}
+
+export interface AutonomousRunResult {
+  run_id: string;
+  goal: string;
+  status: string;
+  step_count: number;
+  verified_steps: number;
+  duration_ms: number;
+  summary: string;
+}
+
+export interface AgentRoutine {
+  id: number;
+  name: string;
+  channel_slug: string;
+  agent_name: string;
+  cadence: string;
+  enabled: boolean;
+  last_status: string;
+  last_summary: string;
+}
+
+export interface McpCatalogEntry {
+  id: number;
+  repo_full_name: string;
+  description: string;
+  stars: number;
+  category: string;
+  language: string;
+}
+
+export interface PcGpuInfo {
+  available: boolean;
+  name?: string;
+  utilization_gpu_percent?: number;
+  memory_used_mb?: number;
+  memory_total_mb?: number;
+  temperature_c?: number;
+}
+
 const TOKEN_STORE_KEY = 'john_ai_tokens_v2';
 const DEFAULT_API_BASE = 'http://10.0.2.2:8000';
 
@@ -323,4 +389,109 @@ export const mobileApi = {
     }
     return res.json();
   },
+
+  // Agent Chat workspace (v0.3.0)
+  agentChatBootstrap: (baseUrl: string) =>
+    request<{ channels: AgentChatChannel[]; pending_approvals_count: number }>(
+      baseUrl,
+      '/agent-chat/bootstrap'
+    ),
+  agentChatMessages: (baseUrl: string, channelId: number) =>
+    request<{ channel: AgentChatChannel; messages: AgentChatMessage[] }>(
+      baseUrl,
+      `/agent-chat/channels/${channelId}/messages`
+    ),
+  agentChatSend: (baseUrl: string, channelId: number, content: string, useLlm = true) =>
+    request<{
+      router: { routed_by: string; selected_agents: string[]; rationale: string };
+      user_message: AgentChatMessage;
+      agent_messages: AgentChatMessage[];
+    }>(baseUrl, `/agent-chat/channels/${channelId}/messages`, {
+      method: 'POST',
+      body: JSON.stringify({ content, use_llm: useLlm }),
+    }),
+  agentChatDecideApproval: (baseUrl: string, approvalId: number, approved: boolean) =>
+    request<AgentChatApproval>(baseUrl, `/agent-chat/approvals/${approvalId}/decide`, {
+      method: 'POST',
+      body: JSON.stringify({ approved }),
+    }),
+
+  // Intelligence Hub (v0.3.0)
+  solveGoal: (baseUrl: string, goal: string, useLlm = true) =>
+    request<AutonomousRunResult>(baseUrl, '/intelligence/solve', {
+      method: 'POST',
+      body: JSON.stringify({ goal, use_llm: useLlm }),
+    }),
+  kgRecall: (baseUrl: string, q: string) =>
+    request<{ count: number; facts: string[] }>(baseUrl, `/kg/recall?q=${encodeURIComponent(q)}`),
+  kgAddEntity: (
+    baseUrl: string,
+    payload: { name: string; entity_type: 'project' | 'person' | 'tool' | 'goal' | 'concept'; summary: string }
+  ) =>
+    request<{ id: number; name: string }>(baseUrl, '/kg/entities', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+    }),
+  listRoutines: (baseUrl: string) => request<{ routines: AgentRoutine[] }>(baseUrl, '/routines'),
+  runRoutineNow: (baseUrl: string, id: number) =>
+    request<{ routine: AgentRoutine; output_summary: string }>(baseUrl, `/routines/${id}/run`, {
+      method: 'POST',
+    }),
+  researchFetch: (baseUrl: string, url: string, saveToKg = false) =>
+    request<{ title: string; url: string; char_count: number; markdown: string }>(
+      baseUrl,
+      '/research/fetch',
+      { method: 'POST', body: JSON.stringify({ url, save_to_kg: saveToKg }) }
+    ),
+  mcpCatalog: (baseUrl: string) =>
+    request<{ count: number; entries: McpCatalogEntry[] }>(baseUrl, '/mcp/catalog'),
+  mcpDiscoverGithub: (baseUrl: string, query = 'topic:mcp-server') =>
+    request<{ learned_count: number; added: number; updated: number; total_github_matches: number }>(
+      baseUrl,
+      '/mcp/discover-github',
+      {
+        method: 'POST',
+        body: JSON.stringify({ query, limit: 8, save_to_kg: true, post_to_chat: true }),
+      }
+    ),
+
+  // Local PC Agent Bridge (v0.3.0)
+  pcStatus: (baseUrl: string) =>
+    request<{
+      system: {
+        cpu_percent: number;
+        ram_percent: number;
+        disk_c_free_gb: number;
+        battery_percent: number | null;
+        gpu?: PcGpuInfo;
+      };
+      router: { mode: 'auto' | 'offline' | 'online'; local_model: string };
+      update_status: { status?: string; running?: boolean };
+    }>(baseUrl, '/pc/status'),
+  pcGpu: (baseUrl: string) =>
+    request<{ gpu: PcGpuInfo; ollama_online: boolean }>(baseUrl, '/pc/gpu'),
+  pcStartOllama: (baseUrl: string) =>
+    request<{ ollama_online: boolean; started: boolean }>(baseUrl, '/pc/ollama/start', {
+      method: 'POST',
+    }),
+  pcSetMode: (baseUrl: string, mode: 'auto' | 'offline' | 'online') =>
+    request<{ mode: string }>(baseUrl, '/pc/mode', {
+      method: 'POST',
+      body: JSON.stringify({ mode }),
+    }),
+  pcRunUpdate: (baseUrl: string, includeWeb = true) =>
+    request<{ started: boolean; already_running: boolean }>(baseUrl, '/pc/update/run', {
+      method: 'POST',
+      body: JSON.stringify({ include_web: includeWeb }),
+    }),
+  pcUpdateSchedule: (baseUrl: string) =>
+    request<{ exists: boolean; enabled: boolean; state: string; next_run: string | null }>(
+      baseUrl,
+      '/pc/update/schedule'
+    ),
+  pcSetUpdateSchedule: (baseUrl: string, enabled: boolean) =>
+    request<{ exists: boolean; enabled: boolean; state: string }>(baseUrl, '/pc/update/schedule', {
+      method: 'POST',
+      body: JSON.stringify({ enabled }),
+    }),
 };
